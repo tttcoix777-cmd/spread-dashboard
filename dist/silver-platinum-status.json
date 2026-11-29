@@ -1,10 +1,8 @@
 {
-  "last_attempt_at": "2026-11-28T10:58:05+09:00",
+  "last_attempt_at": "2026-11-29T11:02:14+09:00",
   "error": "",
-  "update_status": "UPDATED",
-  "added_dates": [
-    "2026-11-27"
-  ],
+  "update_status": "NO_NEW_DATA",
+  "added_dates": [],
   "data_date": "2026-11-27",
   "latest": {
     "date": "2026-11-27",
@@ -14,14 +12,8 @@
     "v3": 0,
     "change": 274.0
   },
-  "last_success_at": "2026-11-28T10:58:05+09:00",
+  "last_success_at": "2026-11-29T11:02:14+09:00",
   "sources": [
-    {
-      "date": "2026-11-26",
-      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261126.CSV",
-      "origin": "TFX official daily CSV",
-      "sha256": "0aa0be95f5af753e0f88c61cd0b423b7cc46f67cdea7b537e597ee4c7008251b"
-    },
     {
       "date": "2026-11-27",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261127.CSV",
