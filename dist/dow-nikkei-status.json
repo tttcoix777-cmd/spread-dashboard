@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-11-30T11:04:37+09:00",
+  "last_attempt_at": "2026-11-30T16:58:47+09:00",
   "schedule_time_jst": "平日10:30〜13:30（毎時）",
   "error": "",
   "update_status": "NO_NEW_DATA",
@@ -1725,7 +1725,7 @@
       "sha256": "65832dcd7c8dbb03b2e7c548b46871c15350d8cb9b448122d6f240faad127a95"
     }
   ],
-  "last_success_at": "2026-11-30T11:04:37+09:00",
+  "last_success_at": "2026-11-30T16:58:47+09:00",
   "frozen_parameters": {
     "N": 5,
     "MINIMUM_MOVE": 500,
