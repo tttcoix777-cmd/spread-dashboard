@@ -1,2 +1,3 @@
 attempt_at,date,dow,nikkei,spread,ma20,ma50,spread_10d_change,signal_b,signal_c2,update_status,error
 2026-12-01T11:02:57+09:00,2026-11-30,50846.0,59996.0,-9150.0,-8157.85,-11865.76,-1578.0,False,False,UPDATED,
+2026-12-02T00:54:48+09:00,2026-11-30,50846.0,59996.0,-9150.0,-8157.85,-11865.76,-1578.0,False,False,NO_NEW_DATA,
