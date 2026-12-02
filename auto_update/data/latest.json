@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "nikkei225_open": 59994.0,
-  "nikkei225_close": 61151.0,
   "ny_dow_open": 50903.0,
   "ny_dow_close": 50945.0,
+  "nikkei225_open": 59994.0,
+  "nikkei225_close": 61151.0,
   "spread": -10206.0,
   "change": -1056.0,
   "ma20": -8106.65,
