@@ -1,12 +1,10 @@
 {
-  "last_attempt_at": "2026-12-04T09:57:46+09:00",
+  "last_attempt_at": "2026-12-04T22:31:51+09:00",
   "schedule_time_jst": "平日10:30〜13:30（毎時）",
   "error": "",
-  "update_status": "UPDATED",
+  "update_status": "NO_NEW_DATA",
   "stale_attempt_hours": 36,
-  "added_dates": [
-    "2026-12-03"
-  ],
+  "added_dates": [],
   "history": [
     {
       "date": "2026-01-02",
@@ -1683,18 +1681,18 @@
     },
     {
       "date": "2026-12-03",
-      "nikkei225_open": 60867.0,
-      "nikkei225_close": 61789.0,
       "ny_dow_open": 51095.0,
-      "ny_dow_close": 51185.0
+      "ny_dow_close": 51185.0,
+      "nikkei225_open": 60867.0,
+      "nikkei225_close": 61789.0
     }
   ],
   "latest": {
     "date": "2026-12-03",
-    "nikkei225_open": 60867.0,
-    "nikkei225_close": 61789.0,
     "ny_dow_open": 51095.0,
     "ny_dow_close": 51185.0,
+    "nikkei225_open": 60867.0,
+    "nikkei225_close": 61789.0,
     "spread": -10604.0,
     "change": -807.0,
     "ma20": -8353.7,
@@ -1750,17 +1748,12 @@
   },
   "sources": [
     {
-      "date": "2026-12-02",
-      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261202.CSV",
-      "sha256": "c6627b6479802ca3d37827e3ad2b8089598a365d1538f412397218d091ff73fc"
-    },
-    {
       "date": "2026-12-03",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261203.CSV",
       "sha256": "12aa427ca1257fb120fc8371ce59f022458717aee759088f1ae0f66b2da28700"
     }
   ],
-  "last_success_at": "2026-12-04T09:57:46+09:00",
+  "last_success_at": "2026-12-04T22:31:51+09:00",
   "frozen_parameters": {
     "N": 5,
     "MINIMUM_MOVE": 500,
