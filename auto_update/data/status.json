@@ -1,11 +1,11 @@
 {
-  "last_attempt_at": "2026-12-03T11:01:31+09:00",
+  "last_attempt_at": "2026-12-04T09:57:46+09:00",
   "schedule_time_jst": "平日10:30〜13:30（毎時）",
   "error": "",
   "update_status": "UPDATED",
   "stale_attempt_hours": 36,
   "added_dates": [
-    "2026-12-02"
+    "2026-12-03"
   ],
   "history": [
     {
@@ -1676,29 +1676,36 @@
     },
     {
       "date": "2026-12-02",
-      "nikkei225_open": 60999.0,
-      "nikkei225_close": 61118.0,
       "ny_dow_open": 50962.0,
-      "ny_dow_close": 51321.0
+      "ny_dow_close": 51321.0,
+      "nikkei225_open": 60999.0,
+      "nikkei225_close": 61118.0
+    },
+    {
+      "date": "2026-12-03",
+      "nikkei225_open": 60867.0,
+      "nikkei225_close": 61789.0,
+      "ny_dow_open": 51095.0,
+      "ny_dow_close": 51185.0
     }
   ],
   "latest": {
-    "date": "2026-12-02",
-    "nikkei225_open": 60999.0,
-    "nikkei225_close": 61118.0,
-    "ny_dow_open": 50962.0,
-    "ny_dow_close": 51321.0,
-    "spread": -9797.0,
-    "change": 409.0,
-    "ma20": -8113.9,
-    "ma50": -11667.26,
-    "spread_10d_change": -1233.0,
-    "pullback_move": 0.0,
+    "date": "2026-12-03",
+    "nikkei225_open": 60867.0,
+    "nikkei225_close": 61789.0,
+    "ny_dow_open": 51095.0,
+    "ny_dow_close": 51185.0,
+    "spread": -10604.0,
+    "change": -807.0,
+    "ma20": -8353.7,
+    "ma50": -11588.84,
+    "spread_10d_change": -1889.0,
+    "pullback_move": 409.0,
     "signal_b": false,
     "signal_c2": false,
     "signal_state": "NO SIGNAL"
   },
-  "data_date": "2026-12-02",
+  "data_date": "2026-12-03",
   "products": {
     "nikkei225": {
       "name": "日経 225 リセット付証拠金取引（Nikkei 225）2026",
@@ -1743,17 +1750,17 @@
   },
   "sources": [
     {
-      "date": "2026-12-01",
-      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261201.CSV",
-      "sha256": "8547de7f7f55d9b14d1de28aca0bc844aaec7cad91d6756b2b3cac514bfe23fe"
-    },
-    {
       "date": "2026-12-02",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261202.CSV",
       "sha256": "c6627b6479802ca3d37827e3ad2b8089598a365d1538f412397218d091ff73fc"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261203.CSV",
+      "sha256": "12aa427ca1257fb120fc8371ce59f022458717aee759088f1ae0f66b2da28700"
     }
   ],
-  "last_success_at": "2026-12-03T11:01:31+09:00",
+  "last_success_at": "2026-12-04T09:57:46+09:00",
   "frozen_parameters": {
     "N": 5,
     "MINIMUM_MOVE": 500,

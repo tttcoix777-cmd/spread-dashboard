@@ -1,10 +1,10 @@
 {
-  "last_attempt_at": "2026-12-03T11:01:36+09:00",
+  "last_attempt_at": "2026-12-04T09:57:49+09:00",
   "error": "",
   "update_status": "UPDATED",
-  "last_success_at": "2026-12-03T11:01:36+09:00",
-  "data_date": "2026-12-02",
+  "last_success_at": "2026-12-04T09:57:49+09:00",
+  "data_date": "2026-12-03",
   "start_date": "2022-01-03",
-  "source_days": 1279,
-  "rows": 1621
+  "source_days": 1280,
+  "rows": 1623
 }
