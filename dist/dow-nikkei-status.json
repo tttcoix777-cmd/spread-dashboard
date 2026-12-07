@@ -1,10 +1,12 @@
 {
-  "last_attempt_at": "2026-12-06T10:59:13+09:00",
+  "last_attempt_at": "2026-12-07T16:52:26+09:00",
   "schedule_time_jst": "平日10:30〜13:30（毎時）",
   "error": "",
-  "update_status": "NO_NEW_DATA",
+  "update_status": "UPDATED",
   "stale_attempt_hours": 36,
-  "added_dates": [],
+  "added_dates": [
+    "2026-12-04"
+  ],
   "history": [
     {
       "date": "2026-01-02",
@@ -1685,25 +1687,32 @@
       "ny_dow_close": 51185.0,
       "nikkei225_open": 60867.0,
       "nikkei225_close": 61789.0
+    },
+    {
+      "date": "2026-12-04",
+      "nikkei225_open": 61778.0,
+      "nikkei225_close": 60144.0,
+      "ny_dow_open": 51125.0,
+      "ny_dow_close": 50743.0
     }
   ],
   "latest": {
-    "date": "2026-12-03",
-    "ny_dow_open": 51095.0,
-    "ny_dow_close": 51185.0,
-    "nikkei225_open": 60867.0,
-    "nikkei225_close": 61789.0,
-    "spread": -10604.0,
-    "change": -807.0,
-    "ma20": -8353.7,
-    "ma50": -11588.84,
-    "spread_10d_change": -1889.0,
-    "pullback_move": 409.0,
+    "date": "2026-12-04",
+    "nikkei225_open": 61778.0,
+    "nikkei225_close": 60144.0,
+    "ny_dow_open": 51125.0,
+    "ny_dow_close": 50743.0,
+    "spread": -9401.0,
+    "change": 1203.0,
+    "ma20": -8481.15,
+    "ma50": -11479.86,
+    "spread_10d_change": -3059.0,
+    "pullback_move": 0.0,
     "signal_b": false,
     "signal_c2": false,
     "signal_state": "NO SIGNAL"
   },
-  "data_date": "2026-12-03",
+  "data_date": "2026-12-04",
   "products": {
     "nikkei225": {
       "name": "日経 225 リセット付証拠金取引（Nikkei 225）2026",
@@ -1751,9 +1760,14 @@
       "date": "2026-12-03",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261203.CSV",
       "sha256": "12aa427ca1257fb120fc8371ce59f022458717aee759088f1ae0f66b2da28700"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261204.CSV",
+      "sha256": "0b54cf58f8c91d98c263a2acba99c14f6be399e8d26849d9d283f2c111a54ff9"
     }
   ],
-  "last_success_at": "2026-12-06T10:59:13+09:00",
+  "last_success_at": "2026-12-07T16:52:26+09:00",
   "frozen_parameters": {
     "N": 5,
     "MINIMUM_MOVE": 500,
