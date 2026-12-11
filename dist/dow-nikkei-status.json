@@ -1,8 +1,8 @@
 {
-  "last_attempt_at": "2026-12-10T23:18:35+09:00",
+  "last_attempt_at": "2026-12-11T11:15:52+09:00",
   "schedule_time_jst": "平日10:30〜13:30（毎時）",
-  "error": "",
-  "update_status": "NO_NEW_DATA",
+  "error": "固定2026年限は現在取引期間外です。年限を自動切替しません: nikkei225",
+  "update_status": "DATA UPDATE ERROR",
   "stale_attempt_hours": 36,
   "added_dates": [],
   "history": [
