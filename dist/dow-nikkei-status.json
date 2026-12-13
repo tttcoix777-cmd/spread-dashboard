@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-14T06:09:26+09:00",
+  "last_attempt_at": "2026-12-14T06:10:20+09:00",
   "schedule_time_jst": "平日09:07〜13:47 JST（毎時07・27・47分）",
   "signals_allowed": true,
   "candidate_errors": {},
@@ -42,7 +42,7 @@
   },
   "update_status": "NO_NEW_DATA",
   "error": "",
-  "last_success_at": "2026-12-14T06:09:26+09:00",
+  "last_success_at": "2026-12-14T06:10:20+09:00",
   "data_date": "2026-12-10",
   "products": {
     "nikkei225": {
@@ -598,247 +598,247 @@
     {
       "date": "2026-10-02",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261002.CSV",
-      "sha256": "627ae8951495b1217cf3881e872567a7e7c4627751fc82e79955b742569552b9"
+      "sha256": "afe829ebb076cf4e40ca6126a7998047a3dd07cdce745570f5cb1b519f35091e"
     },
     {
       "date": "2026-10-05",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261005.CSV",
-      "sha256": "4e485fc0cf7f4752eabd7ffcdf8cf6ddc927669defb791fb4292137fcca994e5"
+      "sha256": "3f1a2c887e11724f3c91dc17b18a5382308fcadc2ff645b386b8a7119d1aa00f"
     },
     {
       "date": "2026-10-06",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261006.CSV",
-      "sha256": "8c9024fc9763277103246ac397374d754d1459a4b9d9804773c5cc4f8832baf6"
+      "sha256": "50364709f5bdaf773cee067d7e7d81e69f8f438c605f37816043494461a3d67b"
     },
     {
       "date": "2026-10-07",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261007.CSV",
-      "sha256": "011e19de3e0e6f80aa216348c074c16b5a51304126988f0e52360c9a7b114f82"
+      "sha256": "7114237dc4a5b8f5bf19f8de5e5b30de13024171b5749461aaaf11bd0e45a4ca"
     },
     {
       "date": "2026-10-08",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261008.CSV",
-      "sha256": "6160de80f1e5b09bb902b5ee05981ed028f689e7f8794189e34f938f1011f3d4"
+      "sha256": "23fda7156ad0ed919abd802df3aacb1c158c1f28a343cf0f07c0c92e29806d7b"
     },
     {
       "date": "2026-10-09",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261009.CSV",
-      "sha256": "327c5fc78c66068380ab5394e2960e1516045e1fd6661376230b7ee2e693304c"
+      "sha256": "06ef719ee97de39f34c27fed7cf3f47bbbe03f3610f9f7847a6cb41d282dc3ce"
     },
     {
       "date": "2026-10-12",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261012.CSV",
-      "sha256": "de0801d8f70fa85f13bb23a9b8a6fa0aec22928a160e4d47346a9b9eb0649b06"
+      "sha256": "eb176487363bc6abc5acbf762bdf9ba686fcdbae40cd27b80f2b90c4b3fc32b3"
     },
     {
       "date": "2026-10-13",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261013.CSV",
-      "sha256": "c2b98fef8b2c6a0b80c312935d7bc13b8390ae6b891a48c8c2aee12d5f95ce8c"
+      "sha256": "cf125183282462cb565cf5d6dece85f83914f5dfd129c59f1d00c83dffaf4422"
     },
     {
       "date": "2026-10-14",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261014.CSV",
-      "sha256": "c7b8e1dce426080ba277030ad7ac7b05da1edf493f4e2e18511de06180b47121"
+      "sha256": "33fa08d694fcfd680b52af49ffaab3da866ca3e97889a663e9b5761a0874151d"
     },
     {
       "date": "2026-10-15",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261015.CSV",
-      "sha256": "471030d6a7c3cd7c60b96963e8c44180473d2bd8ae5c73bad0517f8aa82a2966"
+      "sha256": "27ce8855e50ba85238f5f00deaaa979368d034c299a39f90aa7b638924bc8d9d"
     },
     {
       "date": "2026-10-16",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261016.CSV",
-      "sha256": "6673a96a3223c5f7c8fe89219ec5152fb157427ac73f1846188c475e5804298a"
+      "sha256": "0a2fbc1ccff224ef40ba7467bc4fa9d7d050cf76e7b0ad0b5821168218afbc2e"
     },
     {
       "date": "2026-10-19",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261019.CSV",
-      "sha256": "a889ffa40c42f2867a363ef8592a5528382ea034b17007ab97bd8da6e2dbfa52"
+      "sha256": "2c0c9dd7138337b49f93580034113c2502a314756709050ac0a4404f717234f7"
     },
     {
       "date": "2026-10-20",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261020.CSV",
-      "sha256": "a4a6e76d8aed0a9d4eeb6d041ac47996ca7c9aeeed172bd063b44c95c11864be"
+      "sha256": "77226f78f657be6836ba0d83473b81faf92aea37531ab0f958a976795e32e203"
     },
     {
       "date": "2026-10-21",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261021.CSV",
-      "sha256": "9e743da4d4ff26d29a7a294392048eb640e4e801a101b94661ee07f0d6880945"
+      "sha256": "540a78ec6db3c906439d596992dea3bd294dc2acc8f0e061345b05d510ce8b5a"
     },
     {
       "date": "2026-10-22",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261022.CSV",
-      "sha256": "399ee88a8b3a4ca49c4dde670c18bf899c50dcb940a4419e6783730b8da98049"
+      "sha256": "173f1cd15b2e41fe7696009e315d07360761604f099440f69f3e73a56d5d8218"
     },
     {
       "date": "2026-10-23",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261023.CSV",
-      "sha256": "9f31529a6c98c38a74b77f1083b3c8936736426323c9655fcad7c664089c0cac"
+      "sha256": "cfbafb99d0b62f8560388e8fad75fee2a4a6b34246eae89bf6c213b51170a0de"
     },
     {
       "date": "2026-10-26",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261026.CSV",
-      "sha256": "176d0e65c3a59a84cc3cf9acdf7ebf17fbfc41a8efc63bc8584449249ba22ee2"
+      "sha256": "560c4ae6f9f2ae5df9927b196559fe4d0e0e98e80d5013dd59f2ee66ec18b0ce"
     },
     {
       "date": "2026-10-27",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261027.CSV",
-      "sha256": "d1bbd2365bff3584945f0ae8938f9773b82a265d03689a7a717b7c90849a84b3"
+      "sha256": "bcebdf9956dad51d681a98fe19b6f046cc87303600993a56f69188520ce52619"
     },
     {
       "date": "2026-10-28",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261028.CSV",
-      "sha256": "bb75a0dc5679067d26ab18734d22d0940d55b3f66c68c72a4dbbd981605ed22f"
+      "sha256": "0c6d99a5b94e3977787c6078a7d49fdd11fe12d9881aca04880001197add6858"
     },
     {
       "date": "2026-10-29",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261029.CSV",
-      "sha256": "57c6eecb20b226f5304bd4766cc4b11ef0cfce1b2336941dc1a941a563d471cf"
+      "sha256": "68f0477e594d71be3f130b5ad4a2cf63a5191047df425b758fc6b6a03db3d1fa"
     },
     {
       "date": "2026-10-30",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261030.CSV",
-      "sha256": "b94fdfb6f93bc81c1a405e5a86fe7db311c1bb789ec46f3bf27f54ee6b2e19fd"
+      "sha256": "f5efcf53fdcc355354fecb98de71c5e61375512bce2c552397c94bcc02c985c8"
     },
     {
       "date": "2026-11-02",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261102.CSV",
-      "sha256": "62b731dcdc5801b86bc0ecce1d3ec2fa20ead6d140a7410f702e846394f54852"
+      "sha256": "b783514827eb6c69e5f13b4af6eaef7eed14ade649af348bf53dfa06e303e686"
     },
     {
       "date": "2026-11-03",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261103.CSV",
-      "sha256": "7c7de3ae6345216241082b900a954aac1e46c46560b7c1587e267196579e9330"
+      "sha256": "1fa074845ab8892f4b0a5c23ee35a841326326f7912f6f030240d09d4b319785"
     },
     {
       "date": "2026-11-04",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261104.CSV",
-      "sha256": "e76a75c1eb0a3375a96a2e56c927ba2a101e89edfc7e6f5da42d01dde00a9501"
+      "sha256": "dda5c0a9c658a202273fa7fa0a563b2c6278c1b74923f56da62faaef7e3386c8"
     },
     {
       "date": "2026-11-05",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261105.CSV",
-      "sha256": "0d11aa18d1ea4361d2ec4fb863f46352348d946df9b159ac7497a67aee50fbcc"
+      "sha256": "88c5235c250e4b138734eab67e64c7731e7b5a6b5e15163351122c0e42f2e776"
     },
     {
       "date": "2026-11-06",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261106.CSV",
-      "sha256": "e1959f39e48cc0d51c0efd9d6699bdad9659655f00291cd88baadfd81d870071"
+      "sha256": "0b4fa51b63c4daf0f4f7448d754760358dd829b03b71380a9cc5c6e55e976f26"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261109.CSV",
-      "sha256": "7ee69c9c82f8375842e22047bcddfa801787563b9b54c043544feedb597a1823"
+      "sha256": "4f1a3b69a8bef750fd6b1363fac1328b3094a43c101e21e0e2e8b1b083fc5a75"
     },
     {
       "date": "2026-11-10",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261110.CSV",
-      "sha256": "fb055d519a0573ad0e7db1d69c05a9f79b5757fc57965ee4d88bd3a8f008fc0d"
+      "sha256": "aee01f2507be61ff1b8c463273e4f9b11aeaf98099373bb6d66f4fcdf1bebfd3"
     },
     {
       "date": "2026-11-11",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261111.CSV",
-      "sha256": "884df79bfab359ac5f76c1595ec2af332cfd4865470f1cb7f0aebe0cd200c01e"
+      "sha256": "017f4f5f45c0288bbf7e998decfa3db2028c8d7a77dc18711dc3d2d221b0c5c4"
     },
     {
       "date": "2026-11-12",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261112.CSV",
-      "sha256": "8a8a7f7528b5b08328f3a5f57dd52b7c71835ff682558b2c1a440283a4fb7ae4"
+      "sha256": "ced47d651b2f584a0b86a0bc52cc18434e291abeab0811e2447286e8b0a8131b"
     },
     {
       "date": "2026-11-13",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261113.CSV",
-      "sha256": "deb9a6ee44242d5e90ee1079421ed1fe0c45fd8f540cfdc5f8fc00315dae152a"
+      "sha256": "70d3c6e72364a97857afad853b5ee47a916220f4120515a7a7abd8d859d0ee89"
     },
     {
       "date": "2026-11-16",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261116.CSV",
-      "sha256": "a3e760d016bf60144f7e014f2777eca9f8e3af6dd81529c82986da380c04e5de"
+      "sha256": "273328e78696ef56a9f13575ca252ae73a78ad6458a2edf89ae44b22c9a85e37"
     },
     {
       "date": "2026-11-17",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261117.CSV",
-      "sha256": "6bb9350f31ab1d538cec2f82d31c060127499bd67a3ca949d441db616a97eee0"
+      "sha256": "26b356e691743204f98b42afe9d795e8c92fab0e88ac1860179a86e164a0193e"
     },
     {
       "date": "2026-11-18",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261118.CSV",
-      "sha256": "dbad4899c79d503768056e79e47d423d14354bd5a634135d52ac21306911004a"
+      "sha256": "ff5d704c78673686ca774de0a0e2f612fa1ae7d0b388cef9ab007351c33663a5"
     },
     {
       "date": "2026-11-19",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261119.CSV",
-      "sha256": "456972a0205a35cc2202d1af5a95d42a9e7058ff99d6d37990531d0db8a8703d"
+      "sha256": "2c45a551455534315c4e9e26e193d28b1d78efa81608ad8daf962b76fb1f795b"
     },
     {
       "date": "2026-11-20",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261120.CSV",
-      "sha256": "84d367e9a7a1e5de97c898a88697512819a5a97b1e21fb0d53122e62b4163374"
+      "sha256": "b4bd422e3ec20082cedb5701877c4a33b0df61c078ae74f537a273fd37ce2326"
     },
     {
       "date": "2026-11-23",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261123.CSV",
-      "sha256": "60681c2b4b3484b0238fc543da7dc9e1dd5fe86be8964b88fa663378c99567aa"
+      "sha256": "a612360a3aeccfda6e9b283d759cfd3e01e09ed9c67ef63bd794d5071f525885"
     },
     {
       "date": "2026-11-24",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261124.CSV",
-      "sha256": "c4e3542864e39aceb19581e470104ddde60f023ea27409f3cff4b55c3efd5e69"
+      "sha256": "8834921414d3c243c5e9ca2bd7725a68123509ea49dea69d1707ce9998be0735"
     },
     {
       "date": "2026-11-25",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261125.CSV",
-      "sha256": "23b7f13bfa9dffde342607c23362106818c80786f3add36ee7a04eb0319e128d"
+      "sha256": "6dd79c441b85fe0cba336a37520e980b8eeffb4534d6ffac03bae6867d4fe549"
     },
     {
       "date": "2026-11-26",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261126.CSV",
-      "sha256": "396cd16e2c4097c583811ae28f1c3f449cfa7ce9c22e06e59acde5801f460c99"
+      "sha256": "0aa0be95f5af753e0f88c61cd0b423b7cc46f67cdea7b537e597ee4c7008251b"
     },
     {
       "date": "2026-11-27",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261127.CSV",
-      "sha256": "3f954420493e166740d85e1fcb07edda2117529b354fcdb44330cb3e4e81325a"
+      "sha256": "65832dcd7c8dbb03b2e7c548b46871c15350d8cb9b448122d6f240faad127a95"
     },
     {
       "date": "2026-11-30",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261130.CSV",
-      "sha256": "9a5487eaec20feca782cc4ee9e5da16dded2539cbc1a22c898ccf67b0889fc52"
+      "sha256": "4b9f4d835fb14a4be089c070beefe1cd323d910117e714bfd27d0be5d54b61be"
     },
     {
       "date": "2026-12-01",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261201.CSV",
-      "sha256": "405ee2a98b55bcd8b960731601f9a54f0155e8df2db8928498881712e312daec"
+      "sha256": "8547de7f7f55d9b14d1de28aca0bc844aaec7cad91d6756b2b3cac514bfe23fe"
     },
     {
       "date": "2026-12-02",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261202.CSV",
-      "sha256": "1aacf952dc2fc71428d02a876cc0d60f7f9b35139463e3389a0144e01ff780c1"
+      "sha256": "c6627b6479802ca3d37827e3ad2b8089598a365d1538f412397218d091ff73fc"
     },
     {
       "date": "2026-12-03",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261203.CSV",
-      "sha256": "28a9715c860c2b7e4111e1e45857e0c67e5288dcac0d0d7767ddf67eb084f1e9"
+      "sha256": "12aa427ca1257fb120fc8371ce59f022458717aee759088f1ae0f66b2da28700"
     },
     {
       "date": "2026-12-04",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261204.CSV",
-      "sha256": "6e56c1aa15a6440e2dfe7b712a56df223660629ac7eec524734596ce230516eb"
+      "sha256": "0b54cf58f8c91d98c263a2acba99c14f6be399e8d26849d9d283f2c111a54ff9"
     },
     {
       "date": "2026-12-07",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261207.CSV",
-      "sha256": "4532f4cb4981574c4bf210fb75301eb4cd1007faf6ded3f6df0de29ff81bc679"
+      "sha256": "3c3b938d320d73702149ac4ee2401fd008aa9f658804ccb38479f43251bce8d8"
     },
     {
       "date": "2026-12-08",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261208.CSV",
-      "sha256": "76471c7eff470107006264dbac6c094e3bf51f0c6dd16409daef4a2a95e0c6fe"
+      "sha256": "85b1b9bda9f4a3805971687998bdc6a4a982086ffc4c0c042ac5ff676d4a1a3b"
     },
     {
       "date": "2026-12-09",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261209.CSV",
-      "sha256": "b6b877196383e871a8158233dc3c5c1198a80f0e5ac7a4ee3adb69a3fccf5f3f"
+      "sha256": "925fd61b049b15ef3e0a8f722845169722cc6f0fa3921d0cbf44d667a3adc986"
     },
     {
       "date": "2026-12-10",
