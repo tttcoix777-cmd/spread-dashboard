@@ -216,14 +216,14 @@ def run(root=ROOT, site=None, now=None, fetch=get_bytes, daily_fetch=fetch_daily
                       valid_until=valid_until, expected_trade_date=expected, verified_lifecycle=entry['products'])
         if latest < expected:
             raise NotPublished('Official data not yet published for expected trading day '+expected)
-        # Archive the old active snapshot exactly once, before switching any strategy inputs.
-        archive = root/'data/archive/2026'
-        if not archive.exists():
+        # Archive each outgoing active year before replacing strategy inputs.
+        previous_year = old[0].get('contract_year', 2026)
+        archive = root/f'data/archive/{previous_year}'
+        if previous_year != year and not archive.exists():
             archive.mkdir(parents=True)
             for p in [root/'data/prices.csv', root/'data/signals.csv', root/'data/latest.json', *status_paths, site/'silver-platinum.csv', site/'metals-viewer.json']:
                 if p.exists():
                     shutil.copy2(p, archive/p.name)
-        previous_year = old[0].get('contract_year', 2026)
         if previous_year != year:
             log = root/'data/rollovers.json'
             events = json.loads(log.read_text(encoding='utf-8')) if log.exists() else []
@@ -257,13 +257,17 @@ def run(root=ROOT, site=None, now=None, fetch=get_bytes, daily_fetch=fetch_daily
         atomic(root/'data/status.json',json_text(index_status))
         atomic(root/'data/metals-status.json',json_text(metal_status))
         print(json.dumps({'status':common,'c2_days':len(indices),'v3_days':len(metals),'metal_days':viewer_status['history_days']},ensure_ascii=False))
+        atomic(root/('logs/contracts-'+now.strftime('%Y%m%dT%H%M%S')+'.json'),json_text(common))
         return 0
     except Exception as exc:
         state = 'OFFICIAL_DATA_PENDING' if isinstance(exc,NotPublished) else 'DATA UPDATE ERROR'
+        common.pop('last_success_at', None)
+        common.pop('data_date', None)
         for path,prior in zip(status_paths,old):
             atomic(path,json_text({**prior,**common,'signals_allowed':False,'update_status':state,'error':str(exc)}))
         atomic(root/'data/status.json',status_paths[0].read_text(encoding='utf-8'))
         atomic(root/'data/metals-status.json',status_paths[1].read_text(encoding='utf-8'))
+        atomic(root/('logs/contracts-'+now.strftime('%Y%m%dT%H%M%S')+'.json'),json_text({**common,'update_status':state,'error':str(exc)}))
         print(state+': '+str(exc))
         return 0 if isinstance(exc,NotPublished) else 1
 
