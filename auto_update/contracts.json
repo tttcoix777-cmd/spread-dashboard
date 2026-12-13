@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "contracts": [
+    {
+      "year": 2027,
+      "source": "https://www.clickkabu365.jp/newsfile/article/20260814-10",
+      "products": {
+        "nikkei225": {
+          "start": "2026-09-14",
+          "last_trade": "2027-12-09",
+          "reset": "2027-12-10"
+        },
+        "ny_dow": {
+          "start": "2026-09-14",
+          "last_trade": "2027-12-16",
+          "reset": "2027-12-20"
+        },
+        "Gold": {
+          "start": "2026-09-14",
+          "last_trade": "2027-12-16",
+          "reset": "2027-12-20"
+        },
+        "Silver": {
+          "start": "2026-09-14",
+          "last_trade": "2027-12-16",
+          "reset": "2027-12-20"
+        },
+        "Platinum": {
+          "start": "2026-09-14",
+          "last_trade": "2027-12-16",
+          "reset": "2027-12-20"
+        }
+      }
+    }
+  ]
+}

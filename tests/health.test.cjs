@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const health=require('../dist/update-health.js'),E=require('../dist/engine.js');
+const stored=JSON.parse(fs.readFileSync('dist/dow-nikkei-status.json','utf8'));
+const s={...stored,signals_allowed:true,update_status:'UPDATED',last_attempt_at:'2026-12-14T06:00:00+09:00',last_success_at:'2026-12-14T06:00:00+09:00',valid_until:'2026-12-14T13:55:00+09:00',expected_trade_date:stored.data_date};
+assert.ok(health(s,Date.parse(s.last_attempt_at)).ok);
+assert.equal(health(s,Date.parse(s.valid_until)).ok,false);
+assert.equal(health({...s,signals_allowed:false}).ok,false);
+assert.equal(health({...s,valid_until:null}).ok,false);
+assert.equal(health({...s,update_status:'OFFICIAL_DATA_PENDING'}).ok,false);
+assert.equal(health({...s,data_date:'2000-01-01'},Date.parse(s.last_attempt_at)).ok,false);
+const rows=E.parse(fs.readFileSync('dist/dow-nikkei.csv','utf8'),'indices'),derived=E.derive(rows,'indices');
+s.history.forEach((r,i)=>{if(i===s.history.length-1){assert.equal(derived[i].spread,s.latest.spread);assert.equal(derived[i].b,Boolean(s.latest.signal_b));assert.equal(derived[i].c2,Boolean(s.latest.signal_c2));}});
+const metals=E.derive(E.parse(fs.readFileSync('dist/silver-platinum.csv','utf8'),'metals'),'metals');
+const m=JSON.parse(fs.readFileSync('dist/silver-platinum-status.json','utf8'));
+assert.equal(metals.at(-1).v3,m.latest.v3);assert.equal(metals.at(-1).spread,m.latest.spread);
+const bundle=JSON.parse(fs.readFileSync('auto_update/data/contracts/2027.json','utf8'));
+assert.equal(bundle.indices.length,rows.length);assert.equal(bundle.metals.length,metals.length);
+console.log('Official calendar health and Python/JS C2/V3 consistency PASS');

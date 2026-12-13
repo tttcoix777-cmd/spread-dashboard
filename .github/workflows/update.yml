@@ -37,7 +37,7 @@ jobs:
       pages: read
     outputs:
       artifact_name: ${{ steps.artifact-name.outputs.name }}
-      data_failed: ${{ steps.update.outcome == 'failure' || steps.metals.outcome == 'failure' || steps.viewer.outcome == 'failure' || steps.viewer_audit.outcome == 'failure' }}
+      data_failed: ${{ steps.update.outcome == 'failure' || steps.viewer_audit.outcome == 'failure' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -52,18 +52,14 @@ jobs:
           node-version: '22'
       - name: Fixed strategy and error handling tests
         run: python -m unittest discover -s auto_update/tests -v
-      - name: Fetch official TFX data
+      - run: node tests/bands.test.cjs
+      - run: node tests/viewer.test.cjs
+      - run: node tests/viewer-v2.test.cjs
+      - run: node tests/health.test.cjs
+      - name: Fetch and validate all reset contracts together
         id: update
         continue-on-error: true
-        run: python auto_update/update_dow_nikkei.py --site-dir dist
-      - name: Update silver-platinum frozen V3
-        id: metals
-        continue-on-error: true
-        run: python auto_update/update_metals.py --site-dir dist
-      - name: Update independent metal chart history
-        id: viewer
-        continue-on-error: true
-        run: python auto_update/update_viewer.py --site-dir dist
+        run: python auto_update/update_contracts.py
       - name: Rebuild Viewer V2 diagnostics from retained source prices
         id: viewer_audit
         continue-on-error: true

@@ -6,7 +6,7 @@
   const strengthColors=['#956215','#526778','#7653a4'];
   const pairs={gs:['Gold','Silver'],gp:['Gold','Platinum'],sp:['Silver','Platinum']};
   let data=null,status=null,calendar=null,loading=null,loadError='',charts=[],rolls=[];
-  const state={view:'contract',pair:'gs',contract:'2026',frame:'day',months:12,mode:'ratio',ma:true,bb1:true,bb2:true,z:true,beta:{gs:'',gp:'',sp:''}};
+  const state={view:'contract',pair:'gs',contract:'2027',frame:'day',months:12,mode:'ratio',ma:true,bb1:true,bb2:true,z:true,beta:{gs:'',gp:'',sp:''}};
   const fmt=(v,n=4)=>Number.isFinite(v)?v.toLocaleString('ja-JP',{maximumFractionDigits:n}):'—';
   const escape=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const $=s=>host.querySelector(s);
@@ -43,7 +43,7 @@
     const visible=M.range(calculated,state.months),last=calculated.at(-1),missing=rows.filter(r=>!(r[a]>0&&r[b]>0)).length;
     const strength=M.strength(rows,{legs:S.legs,frame:state.frame,months:state.months});
     host.innerHTML=`<div class="sectionhead"><div><div class="titleline"><span class="section-index">03</span><h2>金属サヤチャート</h2></div><p class="formula">くりっく株365 / TFX公式確定終値 / 閲覧・比較</p></div><button type="button" data-refresh>データを再読込</button></div>
-    <div class="viewer-status ${loadError||status?.error?'viewer-error':''}" role="status">${escape(loadError||status?.error||(data?'公式データ読込済み':'データを読み込んでいます…'))}<br>最終成功更新：${escape(status?.last_success_at||'未取得')}　データ最終日：${escape(status?.data_date||'—')}　最終取得試行：${escape(status?.last_attempt_at||'—')}${status?.data_date&&(Date.now()-Date.parse(status.data_date+'T00:00:00+09:00'))/86400000>4?'　⚠ データ最終日から4日超：保存済みの過去値':''}</div>
+    <div class="viewer-status ${loadError||!TFXHealth(status).ok?'viewer-error':''}" role="status">${escape(loadError||(!TFXHealth(status).ok?TFXHealth(status).error:'')||(data?'公式データ読込済み':'データを読み込んでいます…'))}<br>最終成功更新：${escape(status?.last_success_at||'未取得')}　データ最終日：${escape(status?.data_date||'—')}　最終取得試行：${escape(status?.last_attempt_at||'—')}${status?.data_date&&(Date.now()-Date.parse(status.data_date+'T00:00:00+09:00'))/86400000>4?'　⚠ データ最終日から4日超：保存済みの過去値':''}</div>
     <div class="viewer-layout"><aside class="viewer-controls card">
     <label>表示方式<select data-control="view">${options([['contract','A：年限別表示'],['continuous','B：長期連続チャート']],state.view)}</select></label>
     <label>銘柄ペア<select data-control="pair">${options([['gs','金 − 銀'],['gp','金 − プラチナ'],['sp','銀 − プラチナ']],state.pair)}</select></label>
@@ -65,7 +65,7 @@
     ${continuous?rollTable():''}
     ${qualityTable(rows,visible)}
     <p class="viewer-help">期間は最終収録日が基準。2023年9月11日以前の銀・Pt価格は生成しません。休業日の価格・サヤ・Zは欠損として線を切断し、その後の正常価格から計算を再開します。確認済み休業日が週末・月末の場合は同じ週・月の最終共通取引日を採用。未知の欠損を含む足は無効です。</p>
-    <details><summary>出典・計算仕様・表示データ</summary><p><a href="https://www.tfx.co.jp/historical/cfd/" target="_blank" rel="noreferrer">TFX公式ヒストリカルデータ</a> 日次帳票の終値（列12）。原資産ETFの東証終値・現物地金・米ドル建価格とは異なります。翌営業日午前に公表、毎日10:30 JST頃に自動取得。<a href="https://www.clickkabu365.jp/start/publication/pdf/clickkabu365_pamph_notonbo.pdf" target="_blank" rel="noreferrer">取引単位の出典</a>。N=20、母標準偏差、MA±SD/2SD、Z=(現在値−MA)/SD。SD=0は算出不可。未来参照なし。</p><div class="tablewrap"><table><thead><tr><th>日付</th><th>年限</th><th>${names[a]}</th><th>${names[b]}</th><th>サヤ</th><th>MA</th><th>SD</th><th>Z</th></tr></thead><tbody>${visible.slice(-20).reverse().map(r=>`<tr><td>${r.date}</td><td>${escape(r.sourceContract)}</td>${[r.a,r.b,r.value,r.mean,r.sd,r.z].map(v=>`<td>${fmt(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details></div></div>`;
+    <details><summary>出典・計算仕様・表示データ</summary><p><a href="https://www.tfx.co.jp/historical/cfd/" target="_blank" rel="noreferrer">TFX公式ヒストリカルデータ</a> 日次帳票の終値（列12）。原資産ETFの東証終値・現物地金・米ドル建価格とは異なります。翌営業日午前に公表、平日09:07〜13:47 JST（毎時07・27・47分）に自動取得。<a href="https://www.clickkabu365.jp/start/publication/pdf/clickkabu365_pamph_notonbo.pdf" target="_blank" rel="noreferrer">取引単位の出典</a>。N=20、母標準偏差、MA±SD/2SD、Z=(現在値−MA)/SD。SD=0は算出不可。未来参照なし。</p><div class="tablewrap"><table><thead><tr><th>日付</th><th>年限</th><th>${names[a]}</th><th>${names[b]}</th><th>サヤ</th><th>MA</th><th>SD</th><th>Z</th></tr></thead><tbody>${visible.slice(-20).reverse().map(r=>`<tr><td>${r.date}</td><td>${escape(r.sourceContract)}</td>${[r.a,r.b,r.value,r.mean,r.sd,r.z].map(v=>`<td>${fmt(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details></div></div>`;
     charts=[];
     plot('strength',strength.points,S.legs.map((leg,i)=>[leg,strengthColors[i],2]),300);
     plot('main',visible,[['value','#236fbd',2.2],...(state.ma?[['mean','#26975d',1.4]]:[]),...(state.bb1?[['upper1','#d88738',1],['lower1','#d88738',1]]:[]),...(state.bb2?[['upper2','#73aaff',1],['lower2','#73aaff',1]]:[])],360);

@@ -68,7 +68,7 @@ def available_dates(page):
         raise ValueError("TFX公式日足一覧が取得できません")
     return dates
 
-def read_daily(raw, day):
+def read_daily(raw, day, year=2026):
     records = list(csv.reader(io.StringIO(raw.decode("cp932"))))
     stamp = day.replace("-", "")
     if not records or records[0][:2] != ["H00", "PRT-010-CSV-015"] or records[0][3] != stamp:
@@ -78,12 +78,12 @@ def read_daily(raw, day):
     if len(foot) != 1 or int(foot[0][4]) != len(values):
         raise ValueError("TFX帳票欠損: " + day)
     result = {"Date": day}
-    for leg, code in CODES.items():
+    for leg, code in {k: v.replace('26/', str(year)[2:] + '/') for k, v in CODES.items()}.items():
         match = [r for r in values if len(r) == 20 and r[3] == code]
         if len(match) != 1:
             raise ValueError("TFX商品行重複/欠損: " + leg)
         r = match[0]
-        if r[1] != stamp or not r[4].startswith(PREFIXES[leg]) or "(2026年リセット)" not in r[4]:
+        if r[1] != stamp or not r[4].startswith(PREFIXES[leg]) or f"({year}年リセット)" not in r[4]:
             raise ValueError("TFX商品名・年限不一致: " + leg)
         opening, high, low, close = [float(r[i]) for i in (6, 8, 10, 12)]
         if not all(math.isfinite(v) and v > 0 for v in (opening, high, low, close)) or not low <= min(opening, close) <= max(opening, close) <= high:

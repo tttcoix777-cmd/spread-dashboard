@@ -10,7 +10,7 @@ import update_metals as metals
 
 class MetalsUpdateTests(unittest.TestCase):
     def test_previous_oct1_signal_is_unchanged(self):
-        rows = metals.read_history(ROOT.parent / "dist/silver-platinum.csv")
+        rows = metals.read_history(ROOT / "data/archive/2026/silver-platinum.csv")
         rows = [r for r in rows if r["Date"] <= "2026-10-01"]
         latest = metals.derive(rows)[-1]
         self.assertEqual(latest["date"], "2026-10-01")

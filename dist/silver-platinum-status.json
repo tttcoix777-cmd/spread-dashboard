@@ -1,29 +1,57 @@
 {
-  "last_attempt_at": "2026-12-11T23:54:31+09:00",
-  "error": "",
+  "last_attempt_at": "2026-12-14T06:09:26+09:00",
+  "schedule_time_jst": "平日09:07〜13:47 JST（毎時07・27・47分）",
+  "signals_allowed": true,
+  "candidate_errors": {},
+  "contract_year": 2027,
+  "product_codes": {
+    "nikkei225": "N27/JPY",
+    "ny_dow": "D27/JPY",
+    "Gold": "G27/JPY",
+    "Silver": "V27/JPY",
+    "Platinum": "P27/JPY"
+  },
+  "valid_until": "2026-12-14T13:55:00+09:00",
+  "expected_trade_date": "2026-12-10",
+  "verified_lifecycle": {
+    "nikkei225": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-09",
+      "reset": "2027-12-10"
+    },
+    "ny_dow": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-16",
+      "reset": "2027-12-20"
+    },
+    "Gold": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-16",
+      "reset": "2027-12-20"
+    },
+    "Silver": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-16",
+      "reset": "2027-12-20"
+    },
+    "Platinum": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-16",
+      "reset": "2027-12-20"
+    }
+  },
   "update_status": "NO_NEW_DATA",
-  "added_dates": [],
+  "error": "",
+  "last_success_at": "2026-12-14T06:09:26+09:00",
   "data_date": "2026-12-10",
   "latest": {
     "date": "2026-12-10",
-    "silver": 6398.0,
-    "platinum": 19350.0,
-    "spread": -156.0,
+    "silver": 6368.8,
+    "platinum": 19039.0,
+    "spread": 67.40000000000146,
     "v3": 0,
-    "change": -509.3000000000029
+    "change": -239.6999999999971
   },
-  "last_success_at": "2026-12-11T23:54:31+09:00",
-  "sources": [
-    {
-      "date": "2026-12-10",
-      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261210.CSV",
-      "origin": "TFX official daily CSV",
-      "sha256": "99d6c739a4ea9a29288330edb939da371ac8af17fe99221d84f615409067ccf3"
-    }
-  ],
-  "v3_frozen": true,
-  "product_codes": {
-    "Silver": "V26/JPY",
-    "Platinum": "P26/JPY"
-  }
+  "history_days": 64,
+  "v3_frozen": true
 }

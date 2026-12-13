@@ -16,6 +16,7 @@ jobs:
         with:
           node-version: '22'
       - run: python -m unittest discover -s auto_update/tests -v
+      - run: node tests/health.test.cjs
       - run: node tests/bands.test.cjs
       - run: node tests/viewer.test.cjs
       - run: node tests/viewer-v2.test.cjs

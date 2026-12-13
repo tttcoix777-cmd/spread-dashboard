@@ -12,11 +12,8 @@ function metalHealth() {
   if (a.manualCSV) return {ok:true,manual:true};
   if (a.autoError) return {ok:false,error:a.autoError};
   if (!s) return {ok:false,error:'銀−プラチナの自動更新をまだ確認できません。'};
-  const age = Date.now() - Date.parse(s.last_attempt_at);
-  if (!Number.isFinite(age) || age > 36*3600000 || age < -5*60000)
-    return {ok:false,error:'更新確認から36時間以上経過しました。GitHub Actionsを確認してください。'};
-  if (!['UPDATED','NO_NEW_DATA'].includes(s.update_status) || !s.last_success_at)
-    return {ok:false,error:s.error || 'データ更新エラー。過去データは売買シグナルとして使えません。'};
+  const health = TFXHealth(s);
+  if (!health.ok) return health;
   if (!a.rows.length || s.data_date !== a.rows.at(-1).date)
     return {ok:false,error:'価格CSVと更新ステータスの日付が一致しません。'};
   return {ok:true};
@@ -37,7 +34,7 @@ section = function(kind) {
     '<div class="auto-manual">銀−Ptは手動CSVを表示中です。自動データは下のボタンで復帰できます。</div>' :
     h.ok ? '<div class="auto-ok"><strong>'+stateText+'</strong><span>TFX更新確認済み / 価格日 '+esc(s.data_date)+'</span></div>' :
     '<div class="auto-failed" role="alert"><strong>DATA UPDATE ERROR / 未確認</strong><span>'+esc(h.error)+'</span><p>保存済み最終日：'+esc(r.date)+'。この値から新規取引を判断しないでください。</p></div>';
-  const meta='<div class="auto-meta"><span>最終試行：'+esc(s?.last_attempt_at||'未確認')+'</span><span>最終正常更新：'+esc(s?.last_success_at||'未確認')+'</span><span>更新予定：平日10:30〜13:30の毎時（日本時間）</span><button type="button" data-metals-reload>自動データに戻す / 再確認</button></div>';
+  const meta='<div class="auto-meta"><span>最終試行：'+esc(s?.last_attempt_at||'未確認')+'</span><span>最終正常更新：'+esc(s?.last_success_at||'未確認')+'</span><span>更新予定：平日09:07〜13:47（毎時07・27・47分、日本時間）</span><button type="button" data-metals-reload>自動データに戻す / 再確認</button></div>';
   html=html.replace('<div class="metrics">',banner+meta+'<div class="metrics">');
   if(!h.ok) html=html.replace('最新サヤ','保存済みサヤ（参考）');
   return html;

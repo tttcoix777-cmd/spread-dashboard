@@ -1,0 +1,1547 @@
+{
+  "year": 2027,
+  "indices": [
+    {
+      "date": "2026-09-14",
+      "nikkei225_open": 63505.0,
+      "nikkei225_close": 63519.0,
+      "ny_dow_open": 52419.0,
+      "ny_dow_close": 52461.0
+    },
+    {
+      "date": "2026-09-15",
+      "nikkei225_open": 63565.0,
+      "nikkei225_close": 63802.0,
+      "ny_dow_open": 52434.0,
+      "ny_dow_close": 52111.0
+    },
+    {
+      "date": "2026-09-16",
+      "nikkei225_open": 63867.0,
+      "nikkei225_close": 64487.0,
+      "ny_dow_open": 52162.0,
+      "ny_dow_close": 51501.0
+    },
+    {
+      "date": "2026-09-17",
+      "nikkei225_open": 64775.0,
+      "nikkei225_close": 65243.0,
+      "ny_dow_open": 51637.0,
+      "ny_dow_close": 51838.0
+    },
+    {
+      "date": "2026-09-18",
+      "nikkei225_open": 65192.0,
+      "nikkei225_close": 65400.0,
+      "ny_dow_open": 51788.0,
+      "ny_dow_close": 51693.0
+    },
+    {
+      "date": "2026-09-21",
+      "nikkei225_open": 65678.0,
+      "nikkei225_close": 66824.0,
+      "ny_dow_open": 51812.0,
+      "ny_dow_close": 52120.0
+    },
+    {
+      "date": "2026-09-22",
+      "nikkei225_open": 66788.0,
+      "nikkei225_close": 67400.0,
+      "ny_dow_open": 52097.0,
+      "ny_dow_close": 51903.0
+    },
+    {
+      "date": "2026-09-23",
+      "nikkei225_open": 67349.0,
+      "nikkei225_close": 66352.0,
+      "ny_dow_open": 51896.0,
+      "ny_dow_close": 51500.0
+    },
+    {
+      "date": "2026-09-24",
+      "nikkei225_open": 66397.0,
+      "nikkei225_close": 66144.0,
+      "ny_dow_open": 51506.0,
+      "ny_dow_close": 51402.0
+    },
+    {
+      "date": "2026-09-25",
+      "nikkei225_open": 65999.0,
+      "nikkei225_close": 66914.0,
+      "ny_dow_open": 51313.0,
+      "ny_dow_close": 51815.0
+    },
+    {
+      "date": "2026-09-28",
+      "nikkei225_open": 66646.0,
+      "nikkei225_close": 66280.0,
+      "ny_dow_open": 51646.0,
+      "ny_dow_close": 51482.0
+    },
+    {
+      "date": "2026-09-29",
+      "nikkei225_open": 65930.0,
+      "nikkei225_close": 66425.0,
+      "ny_dow_open": 51528.0,
+      "ny_dow_close": 51351.0
+    },
+    {
+      "date": "2026-09-30",
+      "nikkei225_open": 66417.0,
+      "nikkei225_close": 67213.0,
+      "ny_dow_open": 51466.0,
+      "ny_dow_close": 50948.0
+    },
+    {
+      "date": "2026-10-01",
+      "nikkei225_open": 67383.0,
+      "nikkei225_close": 68632.0,
+      "ny_dow_open": 51089.0,
+      "ny_dow_close": 50944.0
+    },
+    {
+      "date": "2026-10-02",
+      "nikkei225_open": 68602.0,
+      "nikkei225_close": 70004.0,
+      "ny_dow_open": 50993.0,
+      "ny_dow_close": 51169.0
+    },
+    {
+      "date": "2026-10-05",
+      "nikkei225_open": 69913.0,
+      "nikkei225_close": 70238.0,
+      "ny_dow_open": 51239.0,
+      "ny_dow_close": 51272.0
+    },
+    {
+      "date": "2026-10-06",
+      "nikkei225_open": 70274.0,
+      "nikkei225_close": 70968.0,
+      "ny_dow_open": 51335.0,
+      "ny_dow_close": 51523.0
+    },
+    {
+      "date": "2026-10-07",
+      "nikkei225_open": 71083.0,
+      "nikkei225_close": 69963.0,
+      "ny_dow_open": 51570.0,
+      "ny_dow_close": 51180.0
+    },
+    {
+      "date": "2026-10-08",
+      "nikkei225_open": 70059.0,
+      "nikkei225_close": 68522.0,
+      "ny_dow_open": 51213.0,
+      "ny_dow_close": 51252.0
+    },
+    {
+      "date": "2026-10-09",
+      "nikkei225_open": 68538.0,
+      "nikkei225_close": 69209.0,
+      "ny_dow_open": 51273.0,
+      "ny_dow_close": 51680.0
+    },
+    {
+      "date": "2026-10-12",
+      "nikkei225_open": 69434.0,
+      "nikkei225_close": 68594.0,
+      "ny_dow_open": 51744.0,
+      "ny_dow_close": 51854.0
+    },
+    {
+      "date": "2026-10-13",
+      "nikkei225_open": 68431.0,
+      "nikkei225_close": 68355.0,
+      "ny_dow_open": 51891.0,
+      "ny_dow_close": 51698.0
+    },
+    {
+      "date": "2026-10-14",
+      "nikkei225_open": 68203.0,
+      "nikkei225_close": 66913.0,
+      "ny_dow_open": 51674.0,
+      "ny_dow_close": 51635.0
+    },
+    {
+      "date": "2026-10-15",
+      "nikkei225_open": 66479.0,
+      "nikkei225_close": 65991.0,
+      "ny_dow_open": 51664.0,
+      "ny_dow_close": 52194.0
+    },
+    {
+      "date": "2026-10-16",
+      "nikkei225_open": 65634.0,
+      "nikkei225_close": 64126.0,
+      "ny_dow_open": 52203.0,
+      "ny_dow_close": 51979.0
+    },
+    {
+      "date": "2026-10-19",
+      "nikkei225_open": 64232.0,
+      "nikkei225_close": 64893.0,
+      "ny_dow_open": 52181.0,
+      "ny_dow_close": 51967.0
+    },
+    {
+      "date": "2026-10-20",
+      "nikkei225_open": 65044.0,
+      "nikkei225_close": 65147.0,
+      "ny_dow_open": 52027.0,
+      "ny_dow_close": 52530.0
+    },
+    {
+      "date": "2026-10-21",
+      "nikkei225_open": 65506.0,
+      "nikkei225_close": 65214.0,
+      "ny_dow_open": 52524.0,
+      "ny_dow_close": 52851.0
+    },
+    {
+      "date": "2026-10-22",
+      "nikkei225_open": 64741.0,
+      "nikkei225_close": 62907.0,
+      "ny_dow_open": 52695.0,
+      "ny_dow_close": 52856.0
+    },
+    {
+      "date": "2026-10-23",
+      "nikkei225_open": 62588.0,
+      "nikkei225_close": 62862.0,
+      "ny_dow_open": 52912.0,
+      "ny_dow_close": 52190.0
+    },
+    {
+      "date": "2026-10-26",
+      "nikkei225_open": 63141.0,
+      "nikkei225_close": 63064.0,
+      "ny_dow_open": 52232.0,
+      "ny_dow_close": 52364.0
+    },
+    {
+      "date": "2026-10-27",
+      "nikkei225_open": 63258.0,
+      "nikkei225_close": 64626.0,
+      "ny_dow_open": 52352.0,
+      "ny_dow_close": 52403.0
+    },
+    {
+      "date": "2026-10-28",
+      "nikkei225_open": 64661.0,
+      "nikkei225_close": 65232.0,
+      "ny_dow_open": 52437.0,
+      "ny_dow_close": 52497.0
+    },
+    {
+      "date": "2026-10-29",
+      "nikkei225_open": 64589.0,
+      "nikkei225_close": 65123.0,
+      "ny_dow_open": 52566.0,
+      "ny_dow_close": 52335.0
+    },
+    {
+      "date": "2026-10-30",
+      "nikkei225_open": 64125.0,
+      "nikkei225_close": 62834.0,
+      "ny_dow_open": 52381.0,
+      "ny_dow_close": 51747.0
+    },
+    {
+      "date": "2026-11-02",
+      "nikkei225_open": 62935.0,
+      "nikkei225_close": 63029.0,
+      "ny_dow_open": 51876.0,
+      "ny_dow_close": 51994.0
+    },
+    {
+      "date": "2026-11-03",
+      "nikkei225_open": 63126.0,
+      "nikkei225_close": 63350.0,
+      "ny_dow_open": 51982.0,
+      "ny_dow_close": 51753.0
+    },
+    {
+      "date": "2026-11-04",
+      "nikkei225_open": 63648.0,
+      "nikkei225_close": 63388.0,
+      "ny_dow_open": 51770.0,
+      "ny_dow_close": 53378.0
+    },
+    {
+      "date": "2026-11-05",
+      "nikkei225_open": 63363.0,
+      "nikkei225_close": 57605.0,
+      "ny_dow_open": 53473.0,
+      "ny_dow_close": 51465.0
+    },
+    {
+      "date": "2026-11-06",
+      "nikkei225_open": 57384.0,
+      "nikkei225_close": 58440.0,
+      "ny_dow_open": 51268.0,
+      "ny_dow_close": 51285.0
+    },
+    {
+      "date": "2026-11-09",
+      "nikkei225_open": 58685.0,
+      "nikkei225_close": 61194.0,
+      "ny_dow_open": 51386.0,
+      "ny_dow_close": 52411.0
+    },
+    {
+      "date": "2026-11-10",
+      "nikkei225_open": 61216.0,
+      "nikkei225_close": 60322.0,
+      "ny_dow_open": 52449.0,
+      "ny_dow_close": 52231.0
+    },
+    {
+      "date": "2026-11-11",
+      "nikkei225_open": 60575.0,
+      "nikkei225_close": 62256.0,
+      "ny_dow_open": 52306.0,
+      "ny_dow_close": 52510.0
+    },
+    {
+      "date": "2026-11-12",
+      "nikkei225_open": 61887.0,
+      "nikkei225_close": 61471.0,
+      "ny_dow_open": 52587.0,
+      "ny_dow_close": 52309.0
+    },
+    {
+      "date": "2026-11-13",
+      "nikkei225_open": 61687.0,
+      "nikkei225_close": 61307.0,
+      "ny_dow_open": 52356.0,
+      "ny_dow_close": 52336.0
+    },
+    {
+      "date": "2026-11-16",
+      "nikkei225_open": 61613.0,
+      "nikkei225_close": 59485.0,
+      "ny_dow_open": 52440.0,
+      "ny_dow_close": 51600.0
+    },
+    {
+      "date": "2026-11-17",
+      "nikkei225_open": 59321.0,
+      "nikkei225_close": 59147.0,
+      "ny_dow_open": 51608.0,
+      "ny_dow_close": 50766.0
+    },
+    {
+      "date": "2026-11-18",
+      "nikkei225_open": 60041.0,
+      "nikkei225_close": 59109.0,
+      "ny_dow_open": 50893.0,
+      "ny_dow_close": 50215.0
+    },
+    {
+      "date": "2026-11-19",
+      "nikkei225_open": 59524.0,
+      "nikkei225_close": 58155.0,
+      "ny_dow_open": 50306.0,
+      "ny_dow_close": 49123.0
+    },
+    {
+      "date": "2026-11-20",
+      "nikkei225_open": 58030.0,
+      "nikkei225_close": 54850.0,
+      "ny_dow_open": 49114.0,
+      "ny_dow_close": 48170.0
+    },
+    {
+      "date": "2026-11-23",
+      "nikkei225_open": 56046.0,
+      "nikkei225_close": 58199.0,
+      "ny_dow_open": 48580.0,
+      "ny_dow_close": 49611.0
+    },
+    {
+      "date": "2026-11-24",
+      "nikkei225_open": 58170.0,
+      "nikkei225_close": 57632.0,
+      "ny_dow_open": 49645.0,
+      "ny_dow_close": 49999.0
+    },
+    {
+      "date": "2026-11-25",
+      "nikkei225_open": 57668.0,
+      "nikkei225_close": 57618.0,
+      "ny_dow_open": 49980.0,
+      "ny_dow_close": 50149.0
+    },
+    {
+      "date": "2026-11-26",
+      "nikkei225_open": 57560.0,
+      "nikkei225_close": 58044.0,
+      "ny_dow_open": 50281.0,
+      "ny_dow_close": 50406.0
+    },
+    {
+      "date": "2026-11-27",
+      "nikkei225_open": 58089.0,
+      "nikkei225_close": 59049.0,
+      "ny_dow_open": 50443.0,
+      "ny_dow_close": 50788.0
+    },
+    {
+      "date": "2026-11-30",
+      "nikkei225_open": 59638.0,
+      "nikkei225_close": 60244.0,
+      "ny_dow_open": 50905.0,
+      "ny_dow_close": 50844.0
+    },
+    {
+      "date": "2026-12-01",
+      "nikkei225_open": 60257.0,
+      "nikkei225_close": 61426.0,
+      "ny_dow_open": 50894.0,
+      "ny_dow_close": 50961.0
+    },
+    {
+      "date": "2026-12-02",
+      "nikkei225_open": 61225.0,
+      "nikkei225_close": 61395.0,
+      "ny_dow_open": 50950.0,
+      "ny_dow_close": 51279.0
+    },
+    {
+      "date": "2026-12-03",
+      "nikkei225_open": 61155.0,
+      "nikkei225_close": 62037.0,
+      "ny_dow_open": 51095.0,
+      "ny_dow_close": 51181.0
+    },
+    {
+      "date": "2026-12-04",
+      "nikkei225_open": 61999.0,
+      "nikkei225_close": 60389.0,
+      "ny_dow_open": 51133.0,
+      "ny_dow_close": 50758.0
+    },
+    {
+      "date": "2026-12-07",
+      "nikkei225_open": 60640.0,
+      "nikkei225_close": 59326.0,
+      "ny_dow_open": 50790.0,
+      "ny_dow_close": 50431.0
+    },
+    {
+      "date": "2026-12-08",
+      "nikkei225_open": 59327.0,
+      "nikkei225_close": 59877.0,
+      "ny_dow_open": 50414.0,
+      "ny_dow_close": 50730.0
+    },
+    {
+      "date": "2026-12-09",
+      "nikkei225_open": 59645.0,
+      "nikkei225_close": 60677.0,
+      "ny_dow_open": 50598.0,
+      "ny_dow_close": 50752.0
+    },
+    {
+      "date": "2026-12-10",
+      "nikkei225_open": 60624.0,
+      "nikkei225_close": 58492.0,
+      "ny_dow_open": 50820.0,
+      "ny_dow_close": 49153.0
+    }
+  ],
+  "metals": [
+    {
+      "Date": "2026-09-14",
+      "Silver": 8922.2,
+      "Platinum": 24690.0
+    },
+    {
+      "Date": "2026-09-15",
+      "Silver": 8976.4,
+      "Platinum": 24743.0
+    },
+    {
+      "Date": "2026-09-16",
+      "Silver": 8913.8,
+      "Platinum": 24650.0
+    },
+    {
+      "Date": "2026-09-17",
+      "Silver": 9311.0,
+      "Platinum": 25156.0
+    },
+    {
+      "Date": "2026-09-18",
+      "Silver": 9446.1,
+      "Platinum": 25660.0
+    },
+    {
+      "Date": "2026-09-21",
+      "Silver": 9460.0,
+      "Platinum": 25780.0
+    },
+    {
+      "Date": "2026-09-22",
+      "Silver": 9629.5,
+      "Platinum": 26122.0
+    },
+    {
+      "Date": "2026-09-23",
+      "Silver": 9250.0,
+      "Platinum": 25126.0
+    },
+    {
+      "Date": "2026-09-24",
+      "Silver": 9207.3,
+      "Platinum": 25268.0
+    },
+    {
+      "Date": "2026-09-25",
+      "Silver": 9217.8,
+      "Platinum": 25372.0
+    },
+    {
+      "Date": "2026-09-28",
+      "Silver": 8712.3,
+      "Platinum": 24552.0
+    },
+    {
+      "Date": "2026-09-29",
+      "Silver": 8702.3,
+      "Platinum": 23999.0
+    },
+    {
+      "Date": "2026-09-30",
+      "Silver": 8617.1,
+      "Platinum": 24290.0
+    },
+    {
+      "Date": "2026-10-01",
+      "Silver": 8765.3,
+      "Platinum": 24346.0
+    },
+    {
+      "Date": "2026-10-02",
+      "Silver": 8700.0,
+      "Platinum": 24321.0
+    },
+    {
+      "Date": "2026-10-05",
+      "Silver": 8782.7,
+      "Platinum": 24668.0
+    },
+    {
+      "Date": "2026-10-06",
+      "Silver": 8864.4,
+      "Platinum": 24515.0
+    },
+    {
+      "Date": "2026-10-07",
+      "Silver": 8643.8,
+      "Platinum": 23376.0
+    },
+    {
+      "Date": "2026-10-08",
+      "Silver": 8506.0,
+      "Platinum": 23394.0
+    },
+    {
+      "Date": "2026-10-09",
+      "Silver": 8735.5,
+      "Platinum": 24209.0
+    },
+    {
+      "Date": "2026-10-12",
+      "Silver": 8716.5,
+      "Platinum": 24258.0
+    },
+    {
+      "Date": "2026-10-13",
+      "Silver": 8516.4,
+      "Platinum": 23881.0
+    },
+    {
+      "Date": "2026-10-14",
+      "Silver": 8026.4,
+      "Platinum": 22998.0
+    },
+    {
+      "Date": "2026-10-15",
+      "Silver": 8261.4,
+      "Platinum": 23208.0
+    },
+    {
+      "Date": "2026-10-16",
+      "Silver": 8222.7,
+      "Platinum": 23381.0
+    },
+    {
+      "Date": "2026-10-19",
+      "Silver": 8251.1,
+      "Platinum": 23572.0
+    },
+    {
+      "Date": "2026-10-20",
+      "Silver": 8303.6,
+      "Platinum": 23669.0
+    },
+    {
+      "Date": "2026-10-21",
+      "Silver": 8333.0,
+      "Platinum": 23315.0
+    },
+    {
+      "Date": "2026-10-22",
+      "Silver": 7801.8,
+      "Platinum": 22241.0
+    },
+    {
+      "Date": "2026-10-23",
+      "Silver": 7685.3,
+      "Platinum": 22055.0
+    },
+    {
+      "Date": "2026-10-26",
+      "Silver": 7708.1,
+      "Platinum": 21825.0
+    },
+    {
+      "Date": "2026-10-27",
+      "Silver": 7798.0,
+      "Platinum": 21989.0
+    },
+    {
+      "Date": "2026-10-28",
+      "Silver": 7716.7,
+      "Platinum": 22000.0
+    },
+    {
+      "Date": "2026-10-29",
+      "Silver": 7501.7,
+      "Platinum": 21218.0
+    },
+    {
+      "Date": "2026-10-30",
+      "Silver": 7045.4,
+      "Platinum": 20318.0
+    },
+    {
+      "Date": "2026-11-02",
+      "Silver": 7232.2,
+      "Platinum": 20688.0
+    },
+    {
+      "Date": "2026-11-03",
+      "Silver": 7150.9,
+      "Platinum": 20362.0
+    },
+    {
+      "Date": "2026-11-04",
+      "Silver": 7498.4,
+      "Platinum": 21557.0
+    },
+    {
+      "Date": "2026-11-05",
+      "Silver": 7491.4,
+      "Platinum": 21665.0
+    },
+    {
+      "Date": "2026-11-06",
+      "Silver": 7433.5,
+      "Platinum": 22027.0
+    },
+    {
+      "Date": "2026-11-09",
+      "Silver": 7649.3,
+      "Platinum": 22480.0
+    },
+    {
+      "Date": "2026-11-10",
+      "Silver": 7429.5,
+      "Platinum": 22036.0
+    },
+    {
+      "Date": "2026-11-11",
+      "Silver": 7493.2,
+      "Platinum": 22210.0
+    },
+    {
+      "Date": "2026-11-12",
+      "Silver": 7256.8,
+      "Platinum": 21949.0
+    },
+    {
+      "Date": "2026-11-13",
+      "Silver": 7076.3,
+      "Platinum": 21500.0
+    },
+    {
+      "Date": "2026-11-16",
+      "Silver": 6793.6,
+      "Platinum": 20786.0
+    },
+    {
+      "Date": "2026-11-17",
+      "Silver": 6801.2,
+      "Platinum": 20449.0
+    },
+    {
+      "Date": "2026-11-18",
+      "Silver": 6481.6,
+      "Platinum": 19703.0
+    },
+    {
+      "Date": "2026-11-19",
+      "Silver": 6334.1,
+      "Platinum": 19616.0
+    },
+    {
+      "Date": "2026-11-20",
+      "Silver": 5849.9,
+      "Platinum": 18520.0
+    },
+    {
+      "Date": "2026-11-23",
+      "Silver": 6209.2,
+      "Platinum": 19004.0
+    },
+    {
+      "Date": "2026-11-24",
+      "Silver": 5879.3,
+      "Platinum": 18303.0
+    },
+    {
+      "Date": "2026-11-25",
+      "Silver": 5920.5,
+      "Platinum": 18215.0
+    },
+    {
+      "Date": "2026-11-26",
+      "Silver": 5987.8,
+      "Platinum": 18557.0
+    },
+    {
+      "Date": "2026-11-27",
+      "Silver": 6325.9,
+      "Platinum": 19043.0
+    },
+    {
+      "Date": "2026-11-30",
+      "Silver": 6206.5,
+      "Platinum": 18793.0
+    },
+    {
+      "Date": "2026-12-01",
+      "Silver": 6280.7,
+      "Platinum": 18942.0
+    },
+    {
+      "Date": "2026-12-02",
+      "Silver": 6493.6,
+      "Platinum": 19296.0
+    },
+    {
+      "Date": "2026-12-03",
+      "Silver": 6712.8,
+      "Platinum": 19863.0
+    },
+    {
+      "Date": "2026-12-04",
+      "Silver": 6720.2,
+      "Platinum": 19783.0
+    },
+    {
+      "Date": "2026-12-07",
+      "Silver": 6559.1,
+      "Platinum": 19766.0
+    },
+    {
+      "Date": "2026-12-08",
+      "Silver": 6560.3,
+      "Platinum": 19504.0
+    },
+    {
+      "Date": "2026-12-09",
+      "Silver": 6859.7,
+      "Platinum": 20272.0
+    },
+    {
+      "Date": "2026-12-10",
+      "Silver": 6368.8,
+      "Platinum": 19039.0
+    }
+  ],
+  "viewer": [
+    {
+      "Gold": 60858.0,
+      "Silver": 8922.2,
+      "Platinum": 24690.0,
+      "date": "2026-09-14",
+      "contract": "2027"
+    },
+    {
+      "Gold": 61280.0,
+      "Silver": 8976.4,
+      "Platinum": 24743.0,
+      "date": "2026-09-15",
+      "contract": "2027"
+    },
+    {
+      "Gold": 61353.0,
+      "Silver": 8913.8,
+      "Platinum": 24650.0,
+      "date": "2026-09-16",
+      "contract": "2027"
+    },
+    {
+      "Gold": 62366.0,
+      "Silver": 9311.0,
+      "Platinum": 25156.0,
+      "date": "2026-09-17",
+      "contract": "2027"
+    },
+    {
+      "Gold": 63157.0,
+      "Silver": 9446.1,
+      "Platinum": 25660.0,
+      "date": "2026-09-18",
+      "contract": "2027"
+    },
+    {
+      "Gold": 63020.0,
+      "Silver": 9460.0,
+      "Platinum": 25780.0,
+      "date": "2026-09-21",
+      "contract": "2027"
+    },
+    {
+      "Gold": 63259.0,
+      "Silver": 9629.5,
+      "Platinum": 26122.0,
+      "date": "2026-09-22",
+      "contract": "2027"
+    },
+    {
+      "Gold": 62481.0,
+      "Silver": 9250.0,
+      "Platinum": 25126.0,
+      "date": "2026-09-23",
+      "contract": "2027"
+    },
+    {
+      "Gold": 62512.0,
+      "Silver": 9207.3,
+      "Platinum": 25268.0,
+      "date": "2026-09-24",
+      "contract": "2027"
+    },
+    {
+      "Gold": 62101.0,
+      "Silver": 9217.8,
+      "Platinum": 25372.0,
+      "date": "2026-09-25",
+      "contract": "2027"
+    },
+    {
+      "Gold": 59716.0,
+      "Silver": 8712.3,
+      "Platinum": 24552.0,
+      "date": "2026-09-28",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60400.0,
+      "Silver": 8702.3,
+      "Platinum": 23999.0,
+      "date": "2026-09-29",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60163.0,
+      "Silver": 8617.1,
+      "Platinum": 24290.0,
+      "date": "2026-09-30",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60700.0,
+      "Silver": 8765.3,
+      "Platinum": 24346.0,
+      "date": "2026-10-01",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60276.0,
+      "Silver": 8700.0,
+      "Platinum": 24321.0,
+      "date": "2026-10-02",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60177.0,
+      "Silver": 8782.7,
+      "Platinum": 24668.0,
+      "date": "2026-10-05",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60678.0,
+      "Silver": 8864.4,
+      "Platinum": 24515.0,
+      "date": "2026-10-06",
+      "contract": "2027"
+    },
+    {
+      "Gold": 59690.0,
+      "Silver": 8643.8,
+      "Platinum": 23376.0,
+      "date": "2026-10-07",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60029.0,
+      "Silver": 8506.0,
+      "Platinum": 23394.0,
+      "date": "2026-10-08",
+      "contract": "2027"
+    },
+    {
+      "Gold": 61045.0,
+      "Silver": 8735.5,
+      "Platinum": 24209.0,
+      "date": "2026-10-09",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60723.0,
+      "Silver": 8716.5,
+      "Platinum": 24258.0,
+      "date": "2026-10-12",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60633.0,
+      "Silver": 8516.4,
+      "Platinum": 23881.0,
+      "date": "2026-10-13",
+      "contract": "2027"
+    },
+    {
+      "Gold": 59729.0,
+      "Silver": 8026.4,
+      "Platinum": 22998.0,
+      "date": "2026-10-14",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60645.0,
+      "Silver": 8261.4,
+      "Platinum": 23208.0,
+      "date": "2026-10-15",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60587.0,
+      "Silver": 8222.7,
+      "Platinum": 23381.0,
+      "date": "2026-10-16",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60404.0,
+      "Silver": 8251.1,
+      "Platinum": 23572.0,
+      "date": "2026-10-19",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60048.0,
+      "Silver": 8303.6,
+      "Platinum": 23669.0,
+      "date": "2026-10-20",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60176.0,
+      "Silver": 8333.0,
+      "Platinum": 23315.0,
+      "date": "2026-10-21",
+      "contract": "2027"
+    },
+    {
+      "Gold": 58055.0,
+      "Silver": 7801.8,
+      "Platinum": 22241.0,
+      "date": "2026-10-22",
+      "contract": "2027"
+    },
+    {
+      "Gold": 57670.0,
+      "Silver": 7685.3,
+      "Platinum": 22055.0,
+      "date": "2026-10-23",
+      "contract": "2027"
+    },
+    {
+      "Gold": 58066.0,
+      "Silver": 7708.1,
+      "Platinum": 21825.0,
+      "date": "2026-10-26",
+      "contract": "2027"
+    },
+    {
+      "Gold": 58905.0,
+      "Silver": 7798.0,
+      "Platinum": 21989.0,
+      "date": "2026-10-27",
+      "contract": "2027"
+    },
+    {
+      "Gold": 59100.0,
+      "Silver": 7716.7,
+      "Platinum": 22000.0,
+      "date": "2026-10-28",
+      "contract": "2027"
+    },
+    {
+      "Gold": 58380.0,
+      "Silver": 7501.7,
+      "Platinum": 21218.0,
+      "date": "2026-10-29",
+      "contract": "2027"
+    },
+    {
+      "Gold": 56215.0,
+      "Silver": 7045.4,
+      "Platinum": 20318.0,
+      "date": "2026-10-30",
+      "contract": "2027"
+    },
+    {
+      "Gold": 57200.0,
+      "Silver": 7232.2,
+      "Platinum": 20688.0,
+      "date": "2026-11-02",
+      "contract": "2027"
+    },
+    {
+      "Gold": 57093.0,
+      "Silver": 7150.9,
+      "Platinum": 20362.0,
+      "date": "2026-11-03",
+      "contract": "2027"
+    },
+    {
+      "Gold": 59110.0,
+      "Silver": 7498.4,
+      "Platinum": 21557.0,
+      "date": "2026-11-04",
+      "contract": "2027"
+    },
+    {
+      "Gold": 59355.0,
+      "Silver": 7491.4,
+      "Platinum": 21665.0,
+      "date": "2026-11-05",
+      "contract": "2027"
+    },
+    {
+      "Gold": 59128.0,
+      "Silver": 7433.5,
+      "Platinum": 22027.0,
+      "date": "2026-11-06",
+      "contract": "2027"
+    },
+    {
+      "Gold": 60050.0,
+      "Silver": 7649.3,
+      "Platinum": 22480.0,
+      "date": "2026-11-09",
+      "contract": "2027"
+    },
+    {
+      "Gold": 58816.0,
+      "Silver": 7429.5,
+      "Platinum": 22036.0,
+      "date": "2026-11-10",
+      "contract": "2027"
+    },
+    {
+      "Gold": 58533.0,
+      "Silver": 7493.2,
+      "Platinum": 22210.0,
+      "date": "2026-11-11",
+      "contract": "2027"
+    },
+    {
+      "Gold": 56921.0,
+      "Silver": 7256.8,
+      "Platinum": 21949.0,
+      "date": "2026-11-12",
+      "contract": "2027"
+    },
+    {
+      "Gold": 56883.0,
+      "Silver": 7076.3,
+      "Platinum": 21500.0,
+      "date": "2026-11-13",
+      "contract": "2027"
+    },
+    {
+      "Gold": 56394.0,
+      "Silver": 6793.6,
+      "Platinum": 20786.0,
+      "date": "2026-11-16",
+      "contract": "2027"
+    },
+    {
+      "Gold": 56282.0,
+      "Silver": 6801.2,
+      "Platinum": 20449.0,
+      "date": "2026-11-17",
+      "contract": "2027"
+    },
+    {
+      "Gold": 54413.0,
+      "Silver": 6481.6,
+      "Platinum": 19703.0,
+      "date": "2026-11-18",
+      "contract": "2027"
+    },
+    {
+      "Gold": 53532.0,
+      "Silver": 6334.1,
+      "Platinum": 19616.0,
+      "date": "2026-11-19",
+      "contract": "2027"
+    },
+    {
+      "Gold": 51116.0,
+      "Silver": 5849.9,
+      "Platinum": 18520.0,
+      "date": "2026-11-20",
+      "contract": "2027"
+    },
+    {
+      "Gold": 52934.0,
+      "Silver": 6209.2,
+      "Platinum": 19004.0,
+      "date": "2026-11-23",
+      "contract": "2027"
+    },
+    {
+      "Gold": 51831.0,
+      "Silver": 5879.3,
+      "Platinum": 18303.0,
+      "date": "2026-11-24",
+      "contract": "2027"
+    },
+    {
+      "Gold": 52197.0,
+      "Silver": 5920.5,
+      "Platinum": 18215.0,
+      "date": "2026-11-25",
+      "contract": "2027"
+    },
+    {
+      "Gold": 52023.0,
+      "Silver": 5987.8,
+      "Platinum": 18557.0,
+      "date": "2026-11-26",
+      "contract": "2027"
+    },
+    {
+      "Gold": 53364.0,
+      "Silver": 6325.9,
+      "Platinum": 19043.0,
+      "date": "2026-11-27",
+      "contract": "2027"
+    },
+    {
+      "Gold": 53122.0,
+      "Silver": 6206.5,
+      "Platinum": 18793.0,
+      "date": "2026-11-30",
+      "contract": "2027"
+    },
+    {
+      "Gold": 53194.0,
+      "Silver": 6280.7,
+      "Platinum": 18942.0,
+      "date": "2026-12-01",
+      "contract": "2027"
+    },
+    {
+      "Gold": 53958.0,
+      "Silver": 6493.6,
+      "Platinum": 19296.0,
+      "date": "2026-12-02",
+      "contract": "2027"
+    },
+    {
+      "Gold": 55120.0,
+      "Silver": 6712.8,
+      "Platinum": 19863.0,
+      "date": "2026-12-03",
+      "contract": "2027"
+    },
+    {
+      "Gold": 55788.0,
+      "Silver": 6720.2,
+      "Platinum": 19783.0,
+      "date": "2026-12-04",
+      "contract": "2027"
+    },
+    {
+      "Gold": 55601.0,
+      "Silver": 6559.1,
+      "Platinum": 19766.0,
+      "date": "2026-12-07",
+      "contract": "2027"
+    },
+    {
+      "Gold": 55547.0,
+      "Silver": 6560.3,
+      "Platinum": 19504.0,
+      "date": "2026-12-08",
+      "contract": "2027"
+    },
+    {
+      "Gold": 56909.0,
+      "Silver": 6859.7,
+      "Platinum": 20272.0,
+      "date": "2026-12-09",
+      "contract": "2027"
+    },
+    {
+      "Gold": 54856.0,
+      "Silver": 6368.8,
+      "Platinum": 19039.0,
+      "date": "2026-12-10",
+      "contract": "2027"
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-09-14",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260914.CSV",
+      "sha256": "61b8a6daf266626601ee789d87afce2af2108240f672b9fd9c615dca17dcad6f"
+    },
+    {
+      "date": "2026-09-15",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260915.CSV",
+      "sha256": "f4cdf9f610dd2b502d54823e5bbd4a7c7c603de79510c790857890a5f84571fd"
+    },
+    {
+      "date": "2026-09-16",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260916.CSV",
+      "sha256": "bd237545bb31b4fcc8b3ecac29971e38cb0df83642ab4252d6e28f96552a4d67"
+    },
+    {
+      "date": "2026-09-17",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260917.CSV",
+      "sha256": "284d736e1c7093018f9381e66ddad2706b75c644597d5ae96614d6945d902874"
+    },
+    {
+      "date": "2026-09-18",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260918.CSV",
+      "sha256": "3798306c6304fc49da38b42de377d610a871886854cf483f0d0bf3120c13ec64"
+    },
+    {
+      "date": "2026-09-21",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260921.CSV",
+      "sha256": "883c3e8906a270dbb491e70ca02bbba68388e50964982e33290eb21bf3318080"
+    },
+    {
+      "date": "2026-09-22",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260922.CSV",
+      "sha256": "842650dc5c4aaf87632c4791a24732e79792f7586f8cc6b8334e5af1131b3734"
+    },
+    {
+      "date": "2026-09-23",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260923.CSV",
+      "sha256": "47a78b2ca4b9c03f386bfdbb8f73ec3cdb11fbea3b97fef8cbe675feb83a1888"
+    },
+    {
+      "date": "2026-09-24",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260924.CSV",
+      "sha256": "355f0313e65d515f5c3911883f09bce461cd63bfc62d3423ac8a8a67612d737c"
+    },
+    {
+      "date": "2026-09-25",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260925.CSV",
+      "sha256": "6471fc65f5a24b0473e0f1829a9f2f49384e2522532613081e4f4a525a0a6ea0"
+    },
+    {
+      "date": "2026-09-28",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260928.CSV",
+      "sha256": "05814ec6d74504dfad177154f0d6bee8e8fb75622f3c60ee80f9656472e14182"
+    },
+    {
+      "date": "2026-09-29",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260929.CSV",
+      "sha256": "0106c03a2f140bdb889603e9662c3cb96965b4470101f02f08c72722d10443f2"
+    },
+    {
+      "date": "2026-09-30",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20260930.CSV",
+      "sha256": "d2810bb58cc39ffbb29dd9dffb46722ab5674ebb8d9a93a89710d2f566d286e8"
+    },
+    {
+      "date": "2026-10-01",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261001.CSV",
+      "sha256": "da5a74bea4daf1cc290b5035e63cd26389dfa89ae3e2e3e632345a3f21526b44"
+    },
+    {
+      "date": "2026-10-02",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261002.CSV",
+      "sha256": "627ae8951495b1217cf3881e872567a7e7c4627751fc82e79955b742569552b9"
+    },
+    {
+      "date": "2026-10-05",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261005.CSV",
+      "sha256": "4e485fc0cf7f4752eabd7ffcdf8cf6ddc927669defb791fb4292137fcca994e5"
+    },
+    {
+      "date": "2026-10-06",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261006.CSV",
+      "sha256": "8c9024fc9763277103246ac397374d754d1459a4b9d9804773c5cc4f8832baf6"
+    },
+    {
+      "date": "2026-10-07",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261007.CSV",
+      "sha256": "011e19de3e0e6f80aa216348c074c16b5a51304126988f0e52360c9a7b114f82"
+    },
+    {
+      "date": "2026-10-08",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261008.CSV",
+      "sha256": "6160de80f1e5b09bb902b5ee05981ed028f689e7f8794189e34f938f1011f3d4"
+    },
+    {
+      "date": "2026-10-09",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261009.CSV",
+      "sha256": "327c5fc78c66068380ab5394e2960e1516045e1fd6661376230b7ee2e693304c"
+    },
+    {
+      "date": "2026-10-12",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261012.CSV",
+      "sha256": "de0801d8f70fa85f13bb23a9b8a6fa0aec22928a160e4d47346a9b9eb0649b06"
+    },
+    {
+      "date": "2026-10-13",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261013.CSV",
+      "sha256": "c2b98fef8b2c6a0b80c312935d7bc13b8390ae6b891a48c8c2aee12d5f95ce8c"
+    },
+    {
+      "date": "2026-10-14",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261014.CSV",
+      "sha256": "c7b8e1dce426080ba277030ad7ac7b05da1edf493f4e2e18511de06180b47121"
+    },
+    {
+      "date": "2026-10-15",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261015.CSV",
+      "sha256": "471030d6a7c3cd7c60b96963e8c44180473d2bd8ae5c73bad0517f8aa82a2966"
+    },
+    {
+      "date": "2026-10-16",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261016.CSV",
+      "sha256": "6673a96a3223c5f7c8fe89219ec5152fb157427ac73f1846188c475e5804298a"
+    },
+    {
+      "date": "2026-10-19",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261019.CSV",
+      "sha256": "a889ffa40c42f2867a363ef8592a5528382ea034b17007ab97bd8da6e2dbfa52"
+    },
+    {
+      "date": "2026-10-20",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261020.CSV",
+      "sha256": "a4a6e76d8aed0a9d4eeb6d041ac47996ca7c9aeeed172bd063b44c95c11864be"
+    },
+    {
+      "date": "2026-10-21",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261021.CSV",
+      "sha256": "9e743da4d4ff26d29a7a294392048eb640e4e801a101b94661ee07f0d6880945"
+    },
+    {
+      "date": "2026-10-22",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261022.CSV",
+      "sha256": "399ee88a8b3a4ca49c4dde670c18bf899c50dcb940a4419e6783730b8da98049"
+    },
+    {
+      "date": "2026-10-23",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261023.CSV",
+      "sha256": "9f31529a6c98c38a74b77f1083b3c8936736426323c9655fcad7c664089c0cac"
+    },
+    {
+      "date": "2026-10-26",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261026.CSV",
+      "sha256": "176d0e65c3a59a84cc3cf9acdf7ebf17fbfc41a8efc63bc8584449249ba22ee2"
+    },
+    {
+      "date": "2026-10-27",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261027.CSV",
+      "sha256": "d1bbd2365bff3584945f0ae8938f9773b82a265d03689a7a717b7c90849a84b3"
+    },
+    {
+      "date": "2026-10-28",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261028.CSV",
+      "sha256": "bb75a0dc5679067d26ab18734d22d0940d55b3f66c68c72a4dbbd981605ed22f"
+    },
+    {
+      "date": "2026-10-29",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261029.CSV",
+      "sha256": "57c6eecb20b226f5304bd4766cc4b11ef0cfce1b2336941dc1a941a563d471cf"
+    },
+    {
+      "date": "2026-10-30",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261030.CSV",
+      "sha256": "b94fdfb6f93bc81c1a405e5a86fe7db311c1bb789ec46f3bf27f54ee6b2e19fd"
+    },
+    {
+      "date": "2026-11-02",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261102.CSV",
+      "sha256": "62b731dcdc5801b86bc0ecce1d3ec2fa20ead6d140a7410f702e846394f54852"
+    },
+    {
+      "date": "2026-11-03",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261103.CSV",
+      "sha256": "7c7de3ae6345216241082b900a954aac1e46c46560b7c1587e267196579e9330"
+    },
+    {
+      "date": "2026-11-04",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261104.CSV",
+      "sha256": "e76a75c1eb0a3375a96a2e56c927ba2a101e89edfc7e6f5da42d01dde00a9501"
+    },
+    {
+      "date": "2026-11-05",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261105.CSV",
+      "sha256": "0d11aa18d1ea4361d2ec4fb863f46352348d946df9b159ac7497a67aee50fbcc"
+    },
+    {
+      "date": "2026-11-06",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261106.CSV",
+      "sha256": "e1959f39e48cc0d51c0efd9d6699bdad9659655f00291cd88baadfd81d870071"
+    },
+    {
+      "date": "2026-11-09",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261109.CSV",
+      "sha256": "7ee69c9c82f8375842e22047bcddfa801787563b9b54c043544feedb597a1823"
+    },
+    {
+      "date": "2026-11-10",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261110.CSV",
+      "sha256": "fb055d519a0573ad0e7db1d69c05a9f79b5757fc57965ee4d88bd3a8f008fc0d"
+    },
+    {
+      "date": "2026-11-11",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261111.CSV",
+      "sha256": "884df79bfab359ac5f76c1595ec2af332cfd4865470f1cb7f0aebe0cd200c01e"
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261112.CSV",
+      "sha256": "8a8a7f7528b5b08328f3a5f57dd52b7c71835ff682558b2c1a440283a4fb7ae4"
+    },
+    {
+      "date": "2026-11-13",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261113.CSV",
+      "sha256": "deb9a6ee44242d5e90ee1079421ed1fe0c45fd8f540cfdc5f8fc00315dae152a"
+    },
+    {
+      "date": "2026-11-16",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261116.CSV",
+      "sha256": "a3e760d016bf60144f7e014f2777eca9f8e3af6dd81529c82986da380c04e5de"
+    },
+    {
+      "date": "2026-11-17",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261117.CSV",
+      "sha256": "6bb9350f31ab1d538cec2f82d31c060127499bd67a3ca949d441db616a97eee0"
+    },
+    {
+      "date": "2026-11-18",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261118.CSV",
+      "sha256": "dbad4899c79d503768056e79e47d423d14354bd5a634135d52ac21306911004a"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261119.CSV",
+      "sha256": "456972a0205a35cc2202d1af5a95d42a9e7058ff99d6d37990531d0db8a8703d"
+    },
+    {
+      "date": "2026-11-20",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261120.CSV",
+      "sha256": "84d367e9a7a1e5de97c898a88697512819a5a97b1e21fb0d53122e62b4163374"
+    },
+    {
+      "date": "2026-11-23",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261123.CSV",
+      "sha256": "60681c2b4b3484b0238fc543da7dc9e1dd5fe86be8964b88fa663378c99567aa"
+    },
+    {
+      "date": "2026-11-24",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261124.CSV",
+      "sha256": "c4e3542864e39aceb19581e470104ddde60f023ea27409f3cff4b55c3efd5e69"
+    },
+    {
+      "date": "2026-11-25",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261125.CSV",
+      "sha256": "23b7f13bfa9dffde342607c23362106818c80786f3add36ee7a04eb0319e128d"
+    },
+    {
+      "date": "2026-11-26",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261126.CSV",
+      "sha256": "396cd16e2c4097c583811ae28f1c3f449cfa7ce9c22e06e59acde5801f460c99"
+    },
+    {
+      "date": "2026-11-27",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261127.CSV",
+      "sha256": "3f954420493e166740d85e1fcb07edda2117529b354fcdb44330cb3e4e81325a"
+    },
+    {
+      "date": "2026-11-30",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261130.CSV",
+      "sha256": "9a5487eaec20feca782cc4ee9e5da16dded2539cbc1a22c898ccf67b0889fc52"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261201.CSV",
+      "sha256": "405ee2a98b55bcd8b960731601f9a54f0155e8df2db8928498881712e312daec"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261202.CSV",
+      "sha256": "1aacf952dc2fc71428d02a876cc0d60f7f9b35139463e3389a0144e01ff780c1"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261203.CSV",
+      "sha256": "28a9715c860c2b7e4111e1e45857e0c67e5288dcac0d0d7767ddf67eb084f1e9"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261204.CSV",
+      "sha256": "6e56c1aa15a6440e2dfe7b712a56df223660629ac7eec524734596ce230516eb"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261207.CSV",
+      "sha256": "4532f4cb4981574c4bf210fb75301eb4cd1007faf6ded3f6df0de29ff81bc679"
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261208.CSV",
+      "sha256": "76471c7eff470107006264dbac6c094e3bf51f0c6dd16409daef4a2a95e0c6fe"
+    },
+    {
+      "date": "2026-12-09",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261209.CSV",
+      "sha256": "b6b877196383e871a8158233dc3c5c1198a80f0e5ac7a4ee3adb69a3fccf5f3f"
+    },
+    {
+      "date": "2026-12-10",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261210.CSV",
+      "sha256": "99d6c739a4ea9a29288330edb939da371ac8af17fe99221d84f615409067ccf3"
+    }
+  ]
+}

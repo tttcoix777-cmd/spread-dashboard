@@ -1,3 +1,5 @@
+> Production operation has moved to [README_CONTRACTS.md](README_CONTRACTS.md). The legacy 2026 commands below are retained for reference only.
+
 # 銀−プラチナ V3 / 日経225−NYダウ C2 毎日更新ガイド
 
 ## 現在の状態

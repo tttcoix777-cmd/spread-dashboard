@@ -4,7 +4,7 @@ const {audit}=require('../scripts/audit-viewer.cjs');
 const data=JSON.parse(fs.readFileSync('dist/metals-viewer.json','utf8')),calendar=JSON.parse(fs.readFileSync('dist/viewer-calendar.json','utf8'));
 const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,`${a} != ${b}`);
 const frozen=JSON.stringify(data),chain=S.continuous(data,calendar);
-assert.equal(chain.rows[0].date,'2023-09-11');assert.equal(chain.rows.at(-1).date,'2026-10-20');assert.equal(chain.rolls.length,3);
+assert.equal(chain.rows[0].date,'2023-09-11');assert.equal(chain.rows.at(-1).date,data.rows.at(-1).date);assert.equal(chain.rolls.length,3);
 assert.deepEqual(chain.rolls.map(e=>[e.anchor,e.date]),[['2024-10-01','2024-10-02'],['2025-10-01','2025-10-02'],['2026-10-01','2026-10-02']]);
 for(const event of chain.rolls){
   const anchor=chain.rows.find(r=>r.date===event.anchor),next=chain.rows.find(r=>r.date===event.date);
