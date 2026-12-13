@@ -43,7 +43,7 @@
     const visible=M.range(calculated,state.months),last=calculated.at(-1),missing=rows.filter(r=>!(r[a]>0&&r[b]>0)).length;
     const strength=M.strength(rows,{legs:S.legs,frame:state.frame,months:state.months});
     host.innerHTML=`<div class="sectionhead"><div><div class="titleline"><span class="section-index">03</span><h2>金属サヤチャート</h2></div><p class="formula">くりっく株365 / TFX公式確定終値 / 閲覧・比較</p></div><button type="button" data-refresh>データを再読込</button></div>
-    <div class="viewer-status ${loadError||!TFXHealth(status).ok?'viewer-error':''}" role="status">${escape(loadError||(!TFXHealth(status).ok?TFXHealth(status).error:'')||(data?'公式データ読込済み':'データを読み込んでいます…'))}<br>最終成功更新：${escape(status?.last_success_at||'未取得')}　データ最終日：${escape(status?.data_date||'—')}　最終取得試行：${escape(status?.last_attempt_at||'—')}${status?.data_date&&(Date.now()-Date.parse(status.data_date+'T00:00:00+09:00'))/86400000>4?'　⚠ データ最終日から4日超：保存済みの過去値':''}</div>
+    <div class="viewer-status ${loadError||!TFXHealth(status).ok?'viewer-error':''}" role="status">${escape(loadError||(!TFXHealth(status).ok?TFXHealth(status).error:'')||(data?'公式データ読込済み':'データを読み込んでいます…'))}<br>最終成功更新：${escape(status?.last_success_at||'未取得')}　データ最終日：${escape(status?.data_date||'—')}　最終取得試行：${escape(status?.last_attempt_at||'—')}</div>
     <div class="viewer-layout"><aside class="viewer-controls card">
     <label>表示方式<select data-control="view">${options([['contract','A：年限別表示'],['continuous','B：長期連続チャート']],state.view)}</select></label>
     <label>銘柄ペア<select data-control="pair">${options([['gs','金 − 銀'],['gp','金 − プラチナ'],['sp','銀 − プラチナ']],state.pair)}</select></label>
