@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-15T20:22:35+09:00",
+  "last_attempt_at": "2026-12-16T04:26:52+09:00",
   "schedule_time_jst": "平日09:07〜13:47 JST（毎時07・27・47分）",
   "signals_allowed": true,
   "candidate_errors": {},
@@ -42,7 +42,7 @@
   },
   "update_status": "NO_NEW_DATA",
   "error": "",
-  "last_success_at": "2026-12-15T20:22:35+09:00",
+  "last_success_at": "2026-12-16T04:26:52+09:00",
   "data_date": "2026-12-14",
   "products": {
     "nikkei225": {
