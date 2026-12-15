@@ -6,6 +6,8 @@
   const strengthColors=['#956215','#526778','#7653a4'];
   const pairs={gs:['Gold','Silver'],gp:['Gold','Platinum'],sp:['Silver','Platinum']};
   let data=null,status=null,calendar=null,loading=null,loadError='',charts=[],rolls=[];
+  let indexData=null,indexError='';
+  const indexLegs=['nikkei225','ny_dow'],indexNames={nikkei225:'日経225',ny_dow:'NYダウ'},indexColors=['#236fbd','#c28729'];
   const state={view:'contract',pair:'gs',contract:'2027',frame:'day',months:12,mode:'ratio',ma:true,bb1:true,bb2:true,z:true,beta:{gs:'',gp:'',sp:''}};
   const fmt=(v,n=4)=>Number.isFinite(v)?v.toLocaleString('ja-JP',{maximumFractionDigits:n}):'—';
   const escape=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -20,6 +22,7 @@
   async function refresh(force=false){
     if(loading||data&&!force)return;
     loading=true;
+    const indexRequest=fetch('dow-nikkei-status.json',{cache:'no-store'}).then(async r=>{if(!r.ok)throw Error('株価指数データの取得失敗');const next=await r.json();if(!Array.isArray(next.history)||!next.history.length||next.contract_year!==2027||next.products?.nikkei225?.code!=='N27/JPY'||next.products?.ny_dow?.code!=='D27/JPY')throw Error('2027年限の価格履歴を確認できません');let previous='';for(const row of next.history){if(!/^\d{4}-\d{2}-\d{2}$/.test(row.date)||row.date<=previous)throw Error('株価指数の日付不整合');previous=row.date;}indexData=next;indexError='';}).catch(e=>{indexError=e.message;});
     try{
       const responses=await Promise.all(['metals-viewer.json','metals-viewer-status.json','viewer-calendar.json'].map(p=>fetch(p,{cache:'no-store'})));
       if(responses.some(r=>!r.ok))throw new Error('Viewerデータの読み込みに失敗しました');
@@ -29,7 +32,7 @@
       if(next.unit!=='JPY price points'||S.legs.some(k=>next.multiplier?.[k]!==100))throw new Error('価格単位・取引乗数が未確認です');
       data=next;status=nextStatus;calendar=nextCalendar;loadError='';
     }catch(error){loadError=error.message;}
-    finally{loading=false;if(!host.hidden)render();}
+    finally{await indexRequest;loading=false;if(!host.hidden)render();}
   }
   function options(values,selected){return values.map(([v,label])=>`<option value="${v}" ${String(v)===String(selected)?'selected':''}>${label}</option>`).join('');}
   function render(){
@@ -42,6 +45,8 @@
     try{calculated=M.calculate(rows,{a,b,frame:state.frame,mode:state.mode,beta:state.beta[state.pair]===''?null:Number(state.beta[state.pair])});}catch(e){error=e.message;try{calculated=M.calculate(rows,{a,b,frame:state.frame}).map(r=>({...r,value:null,mean:null,sd:null,z:null,upper1:null,lower1:null,upper2:null,lower2:null,indicatorReason:error}));}catch{calculated=[];}}
     const visible=M.range(calculated,state.months),last=calculated.at(-1),missing=rows.filter(r=>!(r[a]>0&&r[b]>0)).length;
     const strength=M.strength(rows,{legs:S.legs,frame:state.frame,months:state.months});
+    const indexRows=(indexData?.history||[]).map(r=>({date:r.date,nikkei225:r.nikkei225_close,ny_dow:r.ny_dow_close,quality:indexLegs.every(k=>Number.isFinite(r[k+'_close'])&&r[k+'_close']>0)?'ok':'missing'}));
+    const indexStrength=M.strength(indexRows,{legs:indexLegs,frame:state.frame,months:state.months});
     host.innerHTML=`<div class="sectionhead"><div><div class="titleline"><span class="section-index">03</span><h2>金属サヤチャート</h2></div><p class="formula">くりっく株365 / TFX公式確定終値 / 閲覧・比較</p></div><button type="button" data-refresh>データを再読込</button></div>
     <div class="viewer-status ${loadError||!TFXHealth(status).ok?'viewer-error':''}" role="status">${escape(loadError||(!TFXHealth(status).ok?TFXHealth(status).error:'')||(data?'公式データ読込済み':'データを読み込んでいます…'))}<br>最終成功更新：${escape(status?.last_success_at||'未取得')}　データ最終日：${escape(status?.data_date||'—')}　最終取得試行：${escape(status?.last_attempt_at||'—')}</div>
     <div class="viewer-layout"><aside class="viewer-controls card">
@@ -59,6 +64,7 @@
     ${error||seriesError?`<p class="viewer-status viewer-error">${escape(error||seriesError)}</p>`:''}
     ${continuous?'<div class="viewer-status viewer-analysis"><strong>分析用の調整系列：実際の約定価格・保有損益とは異なります。</strong><br>2024年限を基準に、毎年10月1日以降で旧・新年限の3金属すべての終値がそろう最初の日に係数を確定。次の帳票日から3銘柄同時に切替。新係数＝旧係数×旧終値÷新終値。過去値の事後変更なし。サヤ比・β差も調整価格から計算するため、生の価格比・損益ではありません。</div>':''}
     ${strengthCard(strength,continuous)}
+    ${indexStrengthCard(indexStrength)}
     <div class="card"><h3>${names[a]} − ${names[b]}　${state.mode==='ratio'?'サヤ比':'サヤ差'} <small>${seriesName}</small></h3><div class="legend"><span>青：サヤ</span>${state.ma?'<span>緑：20MA</span>':''}${state.bb1?'<span>橙：±1σ</span>':''}${state.bb2?'<span>薄青：±2σ</span>':''}<span>橙背景：終値なし</span>${continuous?'<span>紫破線：ロール適用日</span>':''}</div><canvas data-plot="main" aria-label="サヤ推移" role="img" tabindex="0"></canvas><output data-readout>チャートにマウスを合わせるか、左右キーで日付を選択</output></div>
     ${state.z?'<div class="card"><h3>Zスコア</h3><canvas data-plot="z" aria-label="Zスコア推移" role="img" tabindex="0"></canvas></div>':''}
     <div class="card"><h3>金・銀・プラチナの個別価格 <small>独立軸 / ${continuous?'2024年限基準の調整価格':'公式終値（円価格ポイント）'}</small></h3>${S.legs.map((leg,i)=>`<p style="color:${['#236fbd','#c28729','#7c6ab5'][i]}">${names[leg]}</p><canvas data-plot="${leg}" aria-label="${names[leg]}価格推移" role="img" tabindex="0"></canvas>`).join('')}</div>
@@ -68,10 +74,15 @@
     <details><summary>出典・計算仕様・表示データ</summary><p><a href="https://www.tfx.co.jp/historical/cfd/" target="_blank" rel="noreferrer">TFX公式ヒストリカルデータ</a> 日次帳票の終値（列12）。原資産ETFの東証終値・現物地金・米ドル建価格とは異なります。翌営業日午前に公表、平日09:07〜13:47 JST（毎時07・27・47分）に自動取得。<a href="https://www.clickkabu365.jp/start/publication/pdf/clickkabu365_pamph_notonbo.pdf" target="_blank" rel="noreferrer">取引単位の出典</a>。N=20、母標準偏差、MA±SD/2SD、Z=(現在値−MA)/SD。SD=0は算出不可。未来参照なし。</p><div class="tablewrap"><table><thead><tr><th>日付</th><th>年限</th><th>${names[a]}</th><th>${names[b]}</th><th>サヤ</th><th>MA</th><th>SD</th><th>Z</th></tr></thead><tbody>${visible.slice(-20).reverse().map(r=>`<tr><td>${r.date}</td><td>${escape(r.sourceContract)}</td>${[r.a,r.b,r.value,r.mean,r.sd,r.z].map(v=>`<td>${fmt(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details></div></div>`;
     charts=[];
     plot('strength',strength.points,S.legs.map((leg,i)=>[leg,strengthColors[i],2]),300);
+    plot('index-strength',indexStrength.points,indexLegs.map((leg,i)=>[leg,indexColors[i],2]),300);
     plot('main',visible,[['value','#236fbd',2.2],...(state.ma?[['mean','#26975d',1.4]]:[]),...(state.bb1?[['upper1','#d88738',1],['lower1','#d88738',1]]:[]),...(state.bb2?[['upper2','#73aaff',1],['lower2','#73aaff',1]]:[])],360);
     if(state.z)plot('z',visible,[['z','#8975df',1.5]],120);
     S.legs.forEach((leg,i)=>plot(leg,visible,[[leg,['#236fbd','#c28729','#7c6ab5'][i],1.5]],145));
   }
+  function indexStrengthCard({baseDate,latest}){
+    return `<div class="card"><h3>日経225・NYダウの強弱 <small>基準日＝100 / 2027年限</small></h3><div class="legend">${indexLegs.map((leg,i)=>`<span><strong style="color:${indexColors[i]}">━</strong> ${indexNames[leg]}</span>`).join('')}<span>灰色破線：100</span></div><p class="viewer-help"><strong>基準日 ${baseDate||'—'}</strong>　<strong>最新の共通値 ${latest?.date||'—'}</strong>　${indexValues(latest)}</p>${indexError||!['UPDATED','NO_NEW_DATA'].includes(indexData?.update_status)?`<p class="viewer-status viewer-error">${escape(indexError||indexData?.error||'公式データ確認中・保存済み値は参考表示')}</p>`:''}<canvas data-plot="index-strength" aria-label="日経225・NYダウの相対強弱推移" role="img" tabindex="0"></canvas><output data-index-strength-readout>チャートにマウスを合わせるか、左右キーで日付を選択</output><p class="viewer-help">金属チャートと同じ時間足・表示期間を使用。2027年限（N27/JPY・D27/JPY）の保存済みTFX共通終値のみ。表示範囲の最初の共通値＝100。金属の年限・連続表示設定には連動しません。収録前の期間は生成しません。週・月足は最後の共通終値です。原本未収録日は補間しません。</p></div>`;
+  }
+  function indexValues(row){return indexLegs.map(leg=>indexNames[leg]+' '+fmt(row?.[leg],2)).join(' / ');}
   function strengthValues(row){
     return S.legs.map(leg=>names[leg]+' '+fmt(row?.[leg],2)).join(' / ');
   }
@@ -94,7 +105,7 @@
   function plot(id,rows,series,height){
     const canvas=$(`[data-plot="${id}"]`),ctx=canvas.getContext('2d'),w=Math.max(240,canvas.getBoundingClientRect().width),dpr=devicePixelRatio||1;
     canvas.width=w*dpr;canvas.height=height*dpr;canvas.style.height=height+'px';ctx.scale(dpr,dpr);
-    const isStrength=id==='strength';
+    const isIndexStrength=id==='index-strength',isStrength=id==='strength'||isIndexStrength;
     const left=76,right=w-14,top=12,bottom=height-27;
     const values=rows.flatMap(r=>series.map(([k])=>r[k])).filter(Number.isFinite);
     if(!values.length){ctx.fillStyle='#687582';ctx.font='14px system-ui';ctx.fillText('表示可能なデータがありません',left,50);return;}
@@ -111,7 +122,7 @@
       ctx.beginPath();ctx.moveTo(left,y(100));ctx.lineTo(right,y(100));ctx.stroke();
     }
     ctx.strokeStyle='#9879c4';ctx.lineWidth=1;ctx.setLineDash([4,4]);
-    for(const [rollIndex,event] of rolls.entries()){const i=rows.findIndex(r=>r.period===M.periodKey(event.date,state.frame));if(i<0)continue;ctx.beginPath();ctx.moveTo(x(i),top);ctx.lineTo(x(i),bottom);ctx.stroke();if(id==='main'){ctx.fillStyle='#7c5ca3';ctx.textAlign=x(i)>right-90?'right':'left';ctx.fillText(event.date,x(i)>right-90?x(i)-3:x(i)+3,top+12+(right-left<400?rollIndex%2*14:0));}}
+    for(const [rollIndex,event] of (isIndexStrength?[]:rolls).entries()){const i=rows.findIndex(r=>r.period===M.periodKey(event.date,state.frame));if(i<0)continue;ctx.beginPath();ctx.moveTo(x(i),top);ctx.lineTo(x(i),bottom);ctx.stroke();if(id==='main'){ctx.fillStyle='#7c5ca3';ctx.textAlign=x(i)>right-90?'right':'left';ctx.fillText(event.date,x(i)>right-90?x(i)-3:x(i)+3,top+12+(right-left<400?rollIndex%2*14:0));}}
     ctx.setLineDash([]);
     for(const [key,color,width] of series){ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=width;let started=false;rows.forEach((r,i)=>{const v=r[key];if(!Number.isFinite(v)){started=false;return;}if(started)ctx.lineTo(x(i),y(v));else ctx.moveTo(x(i),y(v));started=true;});ctx.stroke();
       rows.forEach((r,i)=>{if(Number.isFinite(r[key])&&!Number.isFinite(rows[i-1]?.[key])&&!Number.isFinite(rows[i+1]?.[key])){ctx.fillStyle=color;ctx.beginPath();ctx.arc(x(i),y(r[key]),2.5,0,Math.PI*2);ctx.fill();}});}
@@ -123,7 +134,7 @@
       const r=rows[i];
       if(isStrength){
         mark(i);
-        $('[data-strength-readout]').textContent=`${r.date}　${strengthValues(r)}　${r.reason||''}`;
+        $(isIndexStrength?'[data-index-strength-readout]':'[data-strength-readout]').textContent=`${r.date}　${isIndexStrength?indexValues(r):strengthValues(r)}　${r.reason||''}`;
         return;
       }
       charts.forEach(c=>c.mark(i));
