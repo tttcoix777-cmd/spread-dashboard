@@ -462,6 +462,13 @@
       "nikkei225_close": 58323.0,
       "ny_dow_open": 49225.0,
       "ny_dow_close": 48522.0
+    },
+    {
+      "date": "2026-12-15",
+      "nikkei225_open": 58611.0,
+      "nikkei225_close": 57795.0,
+      "ny_dow_open": 48670.0,
+      "ny_dow_close": 47746.0
     }
   ],
   "metals": [
@@ -794,6 +801,11 @@
       "Date": "2026-12-14",
       "Silver": 6141.3,
       "Platinum": 18640.0
+    },
+    {
+      "Date": "2026-12-15",
+      "Silver": 6269.8,
+      "Platinum": 19130.0
     }
   ],
   "viewer": [
@@ -1258,6 +1270,13 @@
       "Platinum": 18640.0,
       "date": "2026-12-14",
       "contract": "2027"
+    },
+    {
+      "Gold": 54966.0,
+      "Silver": 6269.8,
+      "Platinum": 19130.0,
+      "date": "2026-12-15",
+      "contract": "2027"
     }
   ],
   "sources": [
@@ -1590,6 +1609,11 @@
       "date": "2026-12-14",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261214.CSV",
       "sha256": "57094a80d5d99ac61f255619632ae9ed13aef2444474da724ee13731709d01b2"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261215.CSV",
+      "sha256": "e26b2f1f5394f3e09f0278355565b44133b03c6f9ba7f71eaa7fe5e3400455e9"
     }
   ]
 }
