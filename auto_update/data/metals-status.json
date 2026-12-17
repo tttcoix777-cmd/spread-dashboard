@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-16T20:40:57+09:00",
+  "last_attempt_at": "2026-12-17T11:17:57+09:00",
   "schedule_time_jst": "平日09:07〜13:47 JST（毎時07・27・47分）",
   "signals_allowed": true,
   "candidate_errors": {},
@@ -40,18 +40,18 @@
       "reset": "2027-12-20"
     }
   },
-  "update_status": "NO_NEW_DATA",
+  "update_status": "UPDATED",
   "error": "",
-  "last_success_at": "2026-12-16T20:40:57+09:00",
-  "data_date": "2026-12-15",
+  "last_success_at": "2026-12-17T11:17:57+09:00",
+  "data_date": "2026-12-16",
   "latest": {
-    "date": "2026-12-15",
-    "silver": 6269.8,
-    "platinum": 19130.0,
-    "spread": -320.59999999999854,
-    "v3": 0,
-    "change": -104.5
+    "date": "2026-12-16",
+    "silver": 6247.6,
+    "platinum": 18828.0,
+    "spread": -85.19999999999709,
+    "v3": 1,
+    "change": 235.40000000000146
   },
-  "history_days": 67,
+  "history_days": 68,
   "v3_frozen": true
 }
