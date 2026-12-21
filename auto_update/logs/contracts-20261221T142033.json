@@ -1,0 +1,47 @@
+{
+  "last_attempt_at": "2026-12-21T14:20:33+09:00",
+  "schedule_time_jst": "平日09:07〜13:47 JST（毎時07・27・47分）",
+  "signals_allowed": true,
+  "candidate_errors": {},
+  "contract_year": 2027,
+  "product_codes": {
+    "nikkei225": "N27/JPY",
+    "ny_dow": "D27/JPY",
+    "Gold": "G27/JPY",
+    "Silver": "V27/JPY",
+    "Platinum": "P27/JPY"
+  },
+  "valid_until": "2026-12-22T13:55:00+09:00",
+  "expected_trade_date": "2026-12-18",
+  "verified_lifecycle": {
+    "nikkei225": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-09",
+      "reset": "2027-12-10"
+    },
+    "ny_dow": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-16",
+      "reset": "2027-12-20"
+    },
+    "Gold": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-16",
+      "reset": "2027-12-20"
+    },
+    "Silver": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-16",
+      "reset": "2027-12-20"
+    },
+    "Platinum": {
+      "start": "2026-09-14",
+      "last_trade": "2027-12-16",
+      "reset": "2027-12-20"
+    }
+  },
+  "update_status": "NO_NEW_DATA",
+  "error": "",
+  "last_success_at": "2026-12-21T14:20:33+09:00",
+  "data_date": "2026-12-18"
+}
