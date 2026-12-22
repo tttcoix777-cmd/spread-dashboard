@@ -1,0 +1,17 @@
+#oil-chart .oil-settings{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center;margin:12px 0 16px;padding:16px 20px}
+#oil-chart .oil-settings label{display:flex;align-items:center;gap:8px;font-size:13px;color:#425f77}
+#oil-chart .oil-settings select{max-width:100%;padding:7px 10px}
+#oil-chart .oil-settings .formula{width:100%;margin:0;line-height:1.7}
+#oil-chart .oil-status{padding:12px 16px;border-radius:7px;background:#edf2f7;color:#526c83;line-height:1.7;font-size:13px}
+#oil-chart .oil-status.ok{background:#e4f4f0;color:#067266}
+#oil-chart .oil-status.bad{background:#fff1df;color:#925e0b}
+#oil-chart .oil-card,#oil-chart .oil-table{margin-bottom:16px}
+#oil-chart .oil-canvas-wrap{width:100%;height:320px;min-width:0}
+#oil-chart canvas{height:100%;width:100%;touch-action:pan-y}
+#oil-chart .oil-readout{margin-top:10px;min-height:38px;font-size:13px;line-height:1.7;color:#425f77;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#oil-chart .oil-sources{font-size:13px;line-height:1.8;color:#63768a}
+#oil-chart .oil-metrics .metric .value{font-size:clamp(18px,2.3vw,27px);overflow-wrap:anywhere}
+#oil-chart .oil-metrics .metric:first-child .value{font-size:clamp(24px,3.1vw,34px)}
+header nav{flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:900px){header nav{justify-content:flex-start}}
+@media(max-width:550px){header nav{gap:10px 18px}#oil-chart .oil-settings{gap:10px;padding:12px}#oil-chart .oil-settings label{max-width:100%;flex-wrap:wrap}#oil-chart .oil-canvas-wrap{height:285px}#oil-chart .oil-metrics .metric .value{font-size:18px}#oil-chart .oil-metrics .metric:first-child .value{font-size:23px}}

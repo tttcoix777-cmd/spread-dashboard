@@ -18,6 +18,7 @@ on:
       - 'dist/*.js'
       - 'dist/*.css'
       - 'dist/viewer-calendar.json'
+      - 'dist/oil-data.json'
       - 'scripts/audit-viewer.cjs'
 
 concurrency:
@@ -56,6 +57,7 @@ jobs:
       - run: node tests/viewer.test.cjs
       - run: node tests/viewer-v2.test.cjs
       - run: node tests/health.test.cjs
+      - run: node tests/oil-monitor.test.cjs
       - name: Fetch and validate all reset contracts together
         id: update
         continue-on-error: true
@@ -64,11 +66,16 @@ jobs:
         id: viewer_audit
         continue-on-error: true
         run: node scripts/audit-viewer.cjs
+      - name: Update independent oil monitor
+        id: oil
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python auto_update/update_oil.py
       - name: Persist data and logs, including error state
         run: |
           git config user.name "TFX data updater"
           git config user.email "tfx-updater@users.noreply.github.com"
-          git add auto_update/data auto_update/logs dist/dow-nikkei.csv dist/dow-nikkei-status.json dist/silver-platinum.csv dist/silver-platinum-status.json dist/metals-viewer.json dist/metals-viewer-status.json dist/metals-viewer-audit.json dist/viewer-v1-gaps.csv dist/viewer-v2-gaps.csv
+          git add auto_update/data auto_update/logs dist/dow-nikkei.csv dist/dow-nikkei-status.json dist/silver-platinum.csv dist/silver-platinum-status.json dist/metals-viewer.json dist/metals-viewer-status.json dist/metals-viewer-audit.json dist/viewer-v1-gaps.csv dist/viewer-v2-gaps.csv dist/oil-data.json
           if ! git diff --cached --quiet; then
             git commit -m "Update TFX data and status"
             git push origin HEAD:main
