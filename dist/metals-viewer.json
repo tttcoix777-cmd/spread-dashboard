@@ -11480,6 +11480,13 @@
       "Platinum": 19299.0,
       "date": "2026-12-18",
       "contract": "2027"
+    },
+    {
+      "Gold": 53727.0,
+      "Silver": 6178.4,
+      "Platinum": 19301.0,
+      "date": "2026-12-21",
+      "contract": "2027"
     }
   ],
   "sources": [
@@ -17937,6 +17944,11 @@
       "date": "2026-12-18",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261218.CSV",
       "sha256": "8d5d53cf102cadbb599b7bf085b01167c603a08657e75f2169ae336fb2623e7c"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261221.CSV",
+      "sha256": "b0410ec281bced7aecabbb6594953970d4bc617c7e0d3248ef6151dde172f23c"
     }
   ]
 }
