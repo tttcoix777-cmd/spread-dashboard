@@ -3,7 +3,7 @@
   "status": "PENDING",
   "data_date": "2026-12-22",
   "latest_wti_date": "2026-12-22",
-  "last_attempt_at": "2026-12-23T11:20:44+09:00",
+  "last_attempt_at": "2026-12-23T14:50:06+09:00",
   "last_success_at": null,
   "error": "ドバイ夜間引け未確認: 2026-11-03, 2026-11-23",
   "rows": [
