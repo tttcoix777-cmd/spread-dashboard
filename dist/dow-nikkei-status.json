@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-22T15:34:43+09:00",
+  "last_attempt_at": "2026-12-23T11:20:42+09:00",
   "schedule_time_jst": "平日09:07〜13:47 JST（毎時07・27・47分）",
   "signals_allowed": true,
   "candidate_errors": {},
@@ -40,10 +40,10 @@
       "reset": "2027-12-20"
     }
   },
-  "update_status": "NO_NEW_DATA",
+  "update_status": "UPDATED",
   "error": "",
-  "last_success_at": "2026-12-22T15:34:43+09:00",
-  "data_date": "2026-12-21",
+  "last_success_at": "2026-12-23T11:20:42+09:00",
+  "data_date": "2026-12-22",
   "products": {
     "nikkei225": {
       "name": "日経 225 リセット付証拠金取引（Nikkei 225）2027",
@@ -555,20 +555,27 @@
       "nikkei225_close": 61628.0,
       "ny_dow_open": 49655.0,
       "ny_dow_close": 49813.0
+    },
+    {
+      "date": "2026-12-22",
+      "nikkei225_open": 61699.0,
+      "nikkei225_close": 60895.0,
+      "ny_dow_open": 49881.0,
+      "ny_dow_close": 49782.0
     }
   ],
   "latest": {
-    "date": "2026-12-21",
-    "nikkei225_open": 61590.0,
-    "nikkei225_close": 61628.0,
-    "ny_dow_open": 49655.0,
-    "ny_dow_close": 49813.0,
-    "spread": -11815.0,
-    "change": 140.0,
-    "ma20": -9773.1,
-    "ma50": -10233.06,
-    "spread_10d_change": -2920.0,
-    "pullback_move": 341.0,
+    "date": "2026-12-22",
+    "nikkei225_open": 61699.0,
+    "nikkei225_close": 60895.0,
+    "ny_dow_open": 49881.0,
+    "ny_dow_close": 49782.0,
+    "spread": -11113.0,
+    "change": 702.0,
+    "ma20": -9947.1,
+    "ma50": -10122.18,
+    "spread_10d_change": -1966.0,
+    "pullback_move": 481.0,
     "signal_b": false,
     "signal_c2": false,
     "signal_state": "NO SIGNAL"
@@ -928,9 +935,14 @@
       "date": "2026-12-21",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261221.CSV",
       "sha256": "b0410ec281bced7aecabbb6594953970d4bc617c7e0d3248ef6151dde172f23c"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261222.CSV",
+      "sha256": "35b21cffcc711636ab3b1837b0896d6d1411b7dbf7b99425a3038c2744d3fcaa"
     }
   ],
-  "history_days": 71,
+  "history_days": 72,
   "frozen_parameters": {
     "N": 5,
     "MINIMUM_MOVE": 500,
