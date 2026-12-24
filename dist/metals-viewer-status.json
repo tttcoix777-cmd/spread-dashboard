@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-23T14:50:03+09:00",
+  "last_attempt_at": "2026-12-24T11:21:00+09:00",
   "schedule_time_jst": "平日09:07〜13:47 JST（毎時07・27・47分）",
   "signals_allowed": true,
   "candidate_errors": {},
@@ -40,9 +40,9 @@
       "reset": "2027-12-20"
     }
   },
-  "update_status": "NO_NEW_DATA",
+  "update_status": "UPDATED",
   "error": "",
-  "last_success_at": "2026-12-23T14:50:03+09:00",
-  "data_date": "2026-12-22",
-  "history_days": 72
+  "last_success_at": "2026-12-24T11:21:00+09:00",
+  "data_date": "2026-12-23",
+  "history_days": 73
 }
