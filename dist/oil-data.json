@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "status": "PENDING",
-  "data_date": "2026-12-23",
-  "latest_wti_date": "2026-12-23",
-  "last_attempt_at": "2026-12-24T14:54:46+09:00",
+  "data_date": "2026-12-24",
+  "latest_wti_date": "2026-12-24",
+  "last_attempt_at": "2026-12-25T11:16:10+09:00",
   "last_success_at": null,
   "error": "ドバイ夜間引け未確認: 2026-11-03, 2026-11-23",
   "rows": [
@@ -882,6 +882,18 @@
       "dubai_contract": "2027-05",
       "dubai_close": 80900,
       "dubai_source": "https://fu.minkabu.jp/news/740974"
+    },
+    {
+      "date": "2026-12-24",
+      "wti_contract": "C27/JPY",
+      "wti_close": 5750.0,
+      "wti_volume": 4790,
+      "wti_source": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261224.CSV",
+      "time_basis": "冬時間: 原則両方 06:00",
+      "report_date": "2026-12-25",
+      "dubai_contract": "2027-05",
+      "dubai_close": 80400,
+      "dubai_source": "https://fu.minkabu.jp/news/741368"
     }
   ]
 }
