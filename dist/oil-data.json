@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "status": "PENDING",
+  "status": "ERROR",
   "data_date": "2026-12-24",
   "latest_wti_date": "2026-12-24",
-  "last_attempt_at": "2026-12-25T14:46:54+09:00",
+  "last_attempt_at": "2026-12-28T15:03:21+09:00",
   "last_success_at": null,
-  "error": "ドバイ夜間引け未確認: 2026-11-03, 2026-11-23",
+  "error": "could not convert string to float: '－－－'",
   "rows": [
     {
       "date": "2026-09-14",
