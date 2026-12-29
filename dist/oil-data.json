@@ -3,7 +3,7 @@
   "status": "ERROR",
   "data_date": "2026-12-24",
   "latest_wti_date": "2026-12-24",
-  "last_attempt_at": "2026-12-29T11:20:50+09:00",
+  "last_attempt_at": "2026-12-29T15:56:47+09:00",
   "last_success_at": null,
   "error": "could not convert string to float: '－－－'",
   "rows": [
