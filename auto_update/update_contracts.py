@@ -87,6 +87,14 @@ def parse_calendar(html, year):
             result[current][day] = {'exchange': row[1] == '○', 'trade': row[3] == '○'}
     if any(not days for days in result.values()):
         raise ValueError('Official per-product calendar unavailable')
+    # The live calendar drops old dates. Retain the partial holiday verified in
+    # https://www.clickkabu365.jp/newsfile/article/20261207-10 for /27 rebuilds.
+    if year == 2027:
+        for leg in ('ny_dow', 'Gold', 'Silver', 'Platinum'):
+            result[leg].setdefault('2026-12-25', {'exchange': True, 'trade': False})
+        # https://www.clickkabu365.jp/newsfile/article/20261209-10
+        for leg in LEGS:
+            result[leg].setdefault('2027-01-01', {'exchange': False, 'trade': False})
     return result
 
 def freshness(calendar, latest, now):
@@ -127,11 +135,13 @@ def build(entry, selected, reports, calendar=None):
         if len(groups) != 1:
             raise ValueError('Missing/duplicate metal contract: '+day)
         viewer += groups
-        try:
-            indices.append(daily_csv(raw, day, selected))
-        except ValueError as exc:
-            if '欠損。自動補完' not in str(exc) or not calendar or any(calendar[k].get(day, {}).get('trade', True) for k in ('nikkei225','ny_dow')):
-                raise
+        closed_indices = {
+            leg for leg in ('nikkei225', 'ny_dow')
+            if (calendar or {}).get(leg, {}).get(day, {}).get('trade') is False
+        }
+        index_row = daily_csv(raw, day, selected, closed_legs=closed_indices)
+        if index_row is not None:
+            indices.append(index_row)
         for leg in ('Gold','Silver','Platinum'):
             if groups[0][leg] is None and (not calendar or calendar[leg].get(day, {}).get('trade', True)):
                 raise ValueError('Unverified missing price: '+leg+' '+day)
@@ -179,8 +189,12 @@ def run(root=ROOT, site=None, now=None, fetch=get_bytes, daily_fetch=fetch_daily
                 cache = root/'logs/raw'
                 cache.mkdir(parents=True, exist_ok=True)
                 start = date.fromisoformat(min(x['start'] for x in entry['products'].values()))
+                published_dates = set(published)
                 days = [start+timedelta(days=i) for i in range((last-start).days+1)
                         if (start+timedelta(days=i)).weekday() < 5]
+                days = [day for day in days if day.strftime('%Y%m%d') in published_dates
+                        or not all(rows.get(day.isoformat(), {}).get('trade') is False
+                                   for rows in calendar.values())]
                 def load(day):
                     compact = day.strftime('%Y%m%d')
                     path = cache/(compact+'.CSV')

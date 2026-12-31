@@ -64,6 +64,21 @@ class ContractTests(unittest.TestCase):
         selected=u.verify_contract(self.fetch(u.PAGE).decode(),self.fetch('notice').decode(),entry)
         raw=(ROOT/'logs/raw/20261210.CSV').read_bytes().replace(b'N27/JPY',b'N26/JPY')
         with self.assertRaises(ValueError):daily_csv(raw,'2026-12-10',selected)
+    def test_one_index_closed_on_christmas(self):
+        entry=json.loads((ROOT/'contracts.json').read_text())['contracts'][0]
+        selected=u.verify_contract(self.fetch(u.PAGE).decode(),self.fetch('notice').decode(),entry)
+        day='2026-12-25'
+        raw=(ROOT/'logs/raw/20261225.CSV').read_bytes()
+        self.assertIsNone(daily_csv(raw,day,selected,closed_legs={'ny_dow'}))
+        # The same OHLC placeholder is an error without calendar confirmation.
+        with self.assertRaises(ValueError):
+            daily_csv(raw,day,selected)
+        # A holiday in one leg must not conceal a missing/misidentified open leg.
+        with self.assertRaisesRegex(ValueError,'欠損・重複'):
+            daily_csv(raw.replace(b'N27/JPY',b'N28/JPY'),day,selected,closed_legs={'ny_dow'})
+        # A valid quote contradicts a closed flag and must not be discarded.
+        with self.assertRaisesRegex(ValueError,'カレンダー'):
+            daily_csv(raw,day,selected,closed_legs={'nikkei225','ny_dow'})
     def test_insufficient_history_stops(self):
         entry=json.loads((ROOT/'contracts.json').read_text())['contracts'][0]
         selected=u.verify_contract(self.fetch(u.PAGE).decode(),self.fetch('notice').decode(),entry)

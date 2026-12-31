@@ -124,7 +124,7 @@ def verify_lifecycle(page, selected, expected, now):
     return observed
 
 
-def daily_csv(raw, day, selected):
+def daily_csv(raw, day, selected, *, closed_legs=()):
     rows = list(csv.reader(io.StringIO(raw.decode("cp932"))))
     target = day.replace("-", "")
     if not rows or rows[0][:2] != ["H00", "PRT-010-CSV-015"] or len(rows[0]) < 4 or rows[0][3] != target:
@@ -143,6 +143,10 @@ def daily_csv(raw, day, selected):
         if len(r) != 20 or r[1] != target or not r[4].startswith(expected_prefix) or f"({product['year']}年リセット)" not in r[4]:
             raise ValueError("TFX商品名・年限・日付・列形式が不一致")
         # TFX PRT-010-CSV-015: 6=始値、8=高値、10=安値、12=終値。14=清算値は使用しない。
+        if leg in closed_legs:
+            if not all(not r[i].strip().strip("-－―") for i in (6, 8, 10, 12)):
+                raise ValueError(f"{day} {product['name']} 休場カレンダーとOHLCが不一致")
+            continue
         for field, index in [("open", 6), ("close", 12)]:
             value = r[index].strip().replace(",", "")
             if not value or value in {"-", "―"}:
@@ -154,7 +158,7 @@ def daily_csv(raw, day, selected):
         high, low = float(r[8]), float(r[10])
         if not all(math.isfinite(v) and v > 0 for v in [high, low]) or not low <= result[f"{leg}_close"] <= high or not low <= result[f"{leg}_open"] <= high:
             raise ValueError("TFX OHLC価格の整合性エラー")
-    return result
+    return None if closed_legs else result
 
 
 def validate_history(rows):
