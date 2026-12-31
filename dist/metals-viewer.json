@@ -11508,6 +11508,34 @@
       "Platinum": 20254.0,
       "date": "2026-12-24",
       "contract": "2027"
+    },
+    {
+      "Gold": null,
+      "Silver": null,
+      "Platinum": null,
+      "date": "2026-12-25",
+      "contract": "2027"
+    },
+    {
+      "Gold": 53549.0,
+      "Silver": 6182.0,
+      "Platinum": 20465.0,
+      "date": "2026-12-28",
+      "contract": "2027"
+    },
+    {
+      "Gold": 52933.0,
+      "Silver": 6096.8,
+      "Platinum": 20349.0,
+      "date": "2026-12-29",
+      "contract": "2027"
+    },
+    {
+      "Gold": 52439.0,
+      "Silver": 5974.6,
+      "Platinum": 20211.0,
+      "date": "2026-12-30",
+      "contract": "2027"
     }
   ],
   "sources": [
@@ -17985,6 +18013,26 @@
       "date": "2026-12-24",
       "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261224.CSV",
       "sha256": "6d4a9ffa00bd20da33149e9b23d8463b4f52a01a8e1f60b65ed12fd5d18c342c"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261225.CSV",
+      "sha256": "843d90f509525132c7ac46681e60850fe53fb69d5256b8ad57e41329861c4676"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261228.CSV",
+      "sha256": "9025285946265b4a8abc559313c322da2cbfd4e7634012db8f2db380c9d24f60"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261229.CSV",
+      "sha256": "dd9573191386f76003ed1fc970c7b88043ed808195cd9aa2f426b750525082fb"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "https://www.tfx.co.jp/kawase/document/PRT-010-CSV-015-20261230.CSV",
+      "sha256": "dd3b05b25a90474f7a04f4ed14de0971c624fe187ed833b460cae69ebdd7623e"
     }
   ]
 }
